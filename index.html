@@ -1,0 +1,2211 @@
+<!DOCTYPE html>
+<!-- saved from url=(0058)file:///C:/Users/20414/Downloads/zhixinhui-full%20(3).html -->
+<html lang="zh-CN"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>职心汇 - 大学生分层就业一站式服务平台</title>
+<link href="./职心汇 - 大学生分层就业一站式服务平台_files/css2" rel="stylesheet">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif;
+  background: #f5f6fa;
+  color: #222;
+  font-size: 14px;
+  line-height: 1.6;
+}
+a { text-decoration: none; color: inherit; }
+button { font-family: inherit; cursor: pointer; border: none; }
+
+/* ===== 顶部公告条 ===== */
+.top-bar { background: #1a2942; color: rgba(255,255,255,0.85); font-size: 12px; padding: 8px 0; }
+.top-bar-inner { max-width: 1280px; margin: 0 auto; padding: 0 24px; display: flex; justify-content: space-between; }
+.top-bar-left span { margin-right: 24px; }
+.top-bar-left i { color: #ff7a45; margin-right: 4px; }
+.top-bar-right a { margin-left: 16px; cursor: pointer; }
+.top-bar-right a:hover { color: #ff7a45; }
+
+/* ===== 主导航 ===== */
+.nav { background: #fff; box-shadow: 0 1px 4px rgba(0,0,0,0.04); position: sticky; top: 0; z-index: 100; }
+.nav-inner { max-width: 1280px; margin: 0 auto; padding: 0 24px; height: 64px; display: flex; align-items: center; gap: 40px; }
+.logo { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 20px; cursor: pointer; }
+.logo-mark { width: 36px; height: 36px; background: linear-gradient(135deg, #2750e8, #1a3bb8); color: #fff; border-radius: 8px; display: grid; place-items: center; font-size: 20px; font-weight: 700; }
+.logo-text { display: flex; flex-direction: column; line-height: 1.1; }
+.logo-cn { font-size: 18px; color: #1a2942; }
+.logo-en { font-size: 10px; color: #999; letter-spacing: 1px; font-weight: 400; }
+
+.nav-menu { display: flex; gap: 4px; flex: 1; }
+.nav-menu a { padding: 0 16px; height: 64px; display: flex; align-items: center; font-size: 15px; color: #333; position: relative; transition: color 0.2s; cursor: pointer; }
+.nav-menu a:hover, .nav-menu a.active { color: #2750e8; }
+.nav-menu a.active::after { content: ''; position: absolute; bottom: 0; left: 16px; right: 16px; height: 3px; background: #2750e8; }
+.nav-menu a .new { background: #ff7a45; color: #fff; font-size: 10px; padding: 1px 6px; border-radius: 8px; margin-left: 4px; vertical-align: top; margin-top: 2px; }
+
+.nav-right { display: flex; gap: 12px; align-items: center; }
+.nav-btn { padding: 8px 18px; font-size: 14px; border-radius: 4px; background: transparent; color: #2750e8; border: 1px solid #2750e8; }
+.nav-btn:hover { background: #f0f4ff; }
+.nav-btn.primary { background: #2750e8; color: #fff; border: 1px solid #2750e8; }
+.nav-btn.primary:hover { background: #1a3bb8; }
+.nav-btn.boss { background: #ff7a45; color: #fff; border: 1px solid #ff7a45; }
+.nav-btn.boss:hover { background: #e8633a; }
+
+/* ===== 页面切换 ===== */
+.page { display: none; }
+.page.active { display: block; }
+
+/* ========== 首页 HERO ========== */
+.hero { background: linear-gradient(135deg, #1a2942 0%, #2750e8 100%); padding: 50px 0 40px; position: relative; overflow: hidden; }
+.hero::before { content: ''; position: absolute; top: -100px; right: -100px; width: 400px; height: 400px; background: radial-gradient(circle, rgba(255,122,69,0.2), transparent 70%); }
+.hero::after { content: ''; position: absolute; bottom: -150px; left: -150px; width: 500px; height: 500px; background: radial-gradient(circle, rgba(39,80,232,0.4), transparent 70%); }
+.hero-inner { max-width: 1280px; margin: 0 auto; padding: 0 24px; position: relative; }
+
+.tier-switch { display: inline-flex; background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2); border-radius: 8px; padding: 4px; margin-bottom: 20px; backdrop-filter: blur(10px); }
+.tier-switch button { background: transparent; color: rgba(255,255,255,0.7); padding: 8px 22px; font-size: 14px; border-radius: 6px; transition: all 0.2s; }
+.tier-switch button:hover { color: #fff; }
+.tier-switch button.active { background: #ff7a45; color: #fff; font-weight: 500; }
+
+.hero-title { color: #fff; font-size: 28px; font-weight: 700; margin-bottom: 8px; }
+.hero-title .hl { color: #ff7a45; }
+.hero-sub { color: rgba(255,255,255,0.75); font-size: 14px; margin-bottom: 28px; }
+
+.search-box { background: #fff; border-radius: 12px; padding: 8px; display: flex; gap: 8px; box-shadow: 0 10px 40px rgba(0,0,0,0.15); max-width: 800px; }
+.search-select { padding: 12px 16px; border-right: 1px solid #eee; font-size: 14px; background: #fff; border: none; outline: none; color: #333; min-width: 110px; border-radius: 8px; }
+.search-input { flex: 1; border: none; outline: none; padding: 14px 16px; font-size: 15px; font-family: inherit; }
+.search-input::placeholder { color: #999; }
+.search-btn { background: #2750e8; color: #fff; padding: 0 36px; font-size: 15px; font-weight: 500; border-radius: 8px; display: flex; align-items: center; gap: 6px; }
+.search-btn:hover { background: #1a3bb8; }
+
+.hot-words { margin-top: 16px; color: rgba(255,255,255,0.7); font-size: 13px; display: flex; gap: 16px; flex-wrap: wrap; }
+.hot-words span { font-weight: 500; color: rgba(255,255,255,0.5); }
+.hot-words a { cursor: pointer; }
+.hot-words a:hover { color: #ff7a45; }
+
+.entry-cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 32px; }
+.entry-card { background: rgba(255,255,255,0.08); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.15); border-radius: 12px; padding: 20px; color: #fff; cursor: pointer; transition: all 0.3s; display: flex; align-items: center; gap: 16px; }
+.entry-card:hover { background: rgba(255,255,255,0.15); transform: translateY(-4px); border-color: #ff7a45; }
+.entry-icon { width: 48px; height: 48px; background: linear-gradient(135deg, #ff7a45, #ff9b6f); border-radius: 10px; display: grid; place-items: center; font-size: 24px; font-weight: 700; flex-shrink: 0; }
+.entry-card:nth-child(2) .entry-icon { background: linear-gradient(135deg, #4d9fff, #2750e8); }
+.entry-card:nth-child(3) .entry-icon { background: linear-gradient(135deg, #00d4a3, #009a78); }
+.entry-card:nth-child(4) .entry-icon { background: linear-gradient(135deg, #c4a35a, #9a7a32); }
+.entry-info { flex: 1; }
+.entry-title { font-size: 16px; font-weight: 500; margin-bottom: 2px; }
+.entry-desc { font-size: 12px; color: rgba(255,255,255,0.6); }
+.entry-badge { background: #ff7a45; color: #fff; font-size: 10px; padding: 2px 6px; border-radius: 4px; font-weight: 500; }
+
+/* ===== 主体容器 ===== */
+.main { max-width: 1280px; margin: 24px auto 0; padding: 0 24px; display: grid; grid-template-columns: 1fr 320px; gap: 20px; }
+.main.full { grid-template-columns: 1fr; }
+
+/* ===== 卡片块通用 ===== */
+.section-card { background: #fff; border-radius: 8px; padding: 24px; margin-bottom: 16px; }
+.section-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; border-bottom: 1px solid #f0f0f0; padding-bottom: 16px; }
+.section-title { font-size: 18px; font-weight: 700; color: #1a2942; display: flex; align-items: center; gap: 10px; }
+.section-title::before { content: ''; width: 4px; height: 18px; background: #2750e8; border-radius: 2px; }
+.section-link { font-size: 13px; color: #2750e8; cursor: pointer; }
+.section-link:hover { color: #ff7a45; }
+
+/* ===== 岗位分类 ===== */
+.cate-rows { display: flex; flex-direction: column; gap: 18px; }
+.cate-row { display: grid; grid-template-columns: 100px 1fr; gap: 16px; align-items: start; padding-bottom: 16px; border-bottom: 1px dashed #f0f0f0; }
+.cate-row:last-child { border-bottom: none; padding-bottom: 0; }
+.cate-name { font-size: 14px; font-weight: 500; color: #1a2942; display: flex; align-items: center; gap: 6px; }
+.cate-name::before { content: ''; width: 4px; height: 4px; background: #ff7a45; border-radius: 50%; }
+.cate-tags { display: flex; flex-wrap: wrap; gap: 16px 20px; }
+.cate-tags a { font-size: 13px; color: #666; transition: color 0.2s; cursor: pointer; }
+.cate-tags a:hover { color: #2750e8; }
+.cate-tags a.hot { color: #ff7a45; font-weight: 500; }
+
+/* ===== 岗位列表 ===== */
+.job-tabs { display: flex; gap: 0; border-bottom: 1px solid #f0f0f0; margin-bottom: 20px; }
+.job-tab { padding: 10px 20px; font-size: 15px; color: #666; cursor: pointer; border-bottom: 3px solid transparent; margin-bottom: -1px; transition: all 0.2s; }
+.job-tab.active { color: #2750e8; border-color: #2750e8; font-weight: 500; }
+.job-tab:hover { color: #2750e8; }
+
+.job-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.job-card { background: #fafbfc; border: 1px solid #f0f0f0; border-radius: 8px; padding: 16px; cursor: pointer; transition: all 0.2s; }
+.job-card:hover { border-color: #2750e8; box-shadow: 0 4px 12px rgba(39,80,232,0.08); transform: translateY(-2px); }
+.job-top { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 8px; }
+.job-title { font-size: 15px; font-weight: 500; color: #1a2942; }
+.job-salary { font-size: 15px; font-weight: 700; color: #ff7a45; }
+.job-meta { display: flex; gap: 8px; font-size: 12px; color: #999; margin-bottom: 12px; }
+.job-meta span:not(:last-child)::after { content: '·'; margin-left: 8px; color: #ddd; }
+.job-tier-badge { display: inline-block; font-size: 11px; padding: 2px 6px; border-radius: 3px; margin-right: 6px; font-weight: 500; }
+.tier-zhuanke { background: #e8f1ff; color: #2750e8; }
+.tier-benke { background: #fff0e8; color: #ff7a45; }
+.tier-985 { background: #f5edd9; color: #9a7a32; }
+
+.job-company { display: flex; align-items: center; gap: 8px; padding-top: 12px; border-top: 1px dashed #eee; }
+.company-logo { width: 32px; height: 32px; border-radius: 6px; background: linear-gradient(135deg, #4d9fff, #2750e8); color: #fff; display: grid; place-items: center; font-size: 14px; font-weight: 700; flex-shrink: 0; }
+.company-logo.c2 { background: linear-gradient(135deg, #ff7a45, #e8633a); }
+.company-logo.c3 { background: linear-gradient(135deg, #00d4a3, #009a78); }
+.company-logo.c4 { background: linear-gradient(135deg, #9b59b6, #6c3483); }
+.company-logo.c5 { background: linear-gradient(135deg, #c4a35a, #9a7a32); }
+.company-logo.c6 { background: linear-gradient(135deg, #2c3e50, #34495e); }
+.company-info { flex: 1; min-width: 0; }
+.company-name { font-size: 13px; color: #333; font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.company-tag { font-size: 11px; color: #999; margin-top: 2px; }
+.job-tags { display: flex; gap: 6px; margin-top: 10px; flex-wrap: wrap; }
+.job-tag { font-size: 11px; padding: 2px 6px; background: #f0f4ff; color: #2750e8; border-radius: 3px; }
+
+/* ===== 右侧栏 ===== */
+.user-card { background: linear-gradient(135deg, #ff7a45, #ff9b6f); border-radius: 8px; padding: 20px; color: #fff; margin-bottom: 16px; position: relative; overflow: hidden; }
+.user-card::before { content: ''; position: absolute; top: -30px; right: -30px; width: 120px; height: 120px; background: rgba(255,255,255,0.1); border-radius: 50%; }
+.user-greeting { font-size: 16px; font-weight: 700; margin-bottom: 4px; }
+.user-tier { font-size: 12px; background: rgba(255,255,255,0.2); padding: 3px 10px; border-radius: 12px; display: inline-block; margin-bottom: 16px; backdrop-filter: blur(10px); }
+.user-stats { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; position: relative; z-index: 1; }
+.user-stat { background: rgba(255,255,255,0.15); border-radius: 6px; padding: 10px 8px; text-align: center; backdrop-filter: blur(10px); }
+.user-stat-num { font-size: 18px; font-weight: 700; }
+.user-stat-lbl { font-size: 11px; opacity: 0.85; margin-top: 2px; }
+
+.mind-card { background: linear-gradient(135deg, #e8fffa, #d4f5ec); border: 1px solid #00d4a3; border-radius: 8px; padding: 16px; margin-bottom: 16px; }
+.mind-head { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
+.mind-dot { width: 8px; height: 8px; background: #00d4a3; border-radius: 50%; animation: pulse 2s infinite; }
+@keyframes pulse { 0%, 100% { box-shadow: 0 0 0 0 rgba(0,212,163,0.6); } 50% { box-shadow: 0 0 0 8px rgba(0,212,163,0); } }
+.mind-title { font-size: 14px; font-weight: 700; color: #1a2942; }
+.mind-status { font-size: 13px; color: #009a78; margin-bottom: 8px; }
+.mind-bar { height: 6px; background: rgba(0,154,120,0.15); border-radius: 3px; overflow: hidden; margin-bottom: 8px; }
+.mind-bar-fill { width: 35%; height: 100%; background: linear-gradient(90deg, #00d4a3, #009a78); border-radius: 3px; }
+.mind-text { font-size: 12px; color: #666; line-height: 1.5; }
+.mind-btn { background: #00d4a3; color: #fff; font-size: 12px; padding: 6px 14px; border-radius: 4px; margin-top: 12px; font-weight: 500; }
+.mind-btn:hover { background: #009a78; }
+
+.exam-card { background: #fff; border-radius: 8px; padding: 16px; margin-bottom: 16px; }
+.exam-tabs { display: flex; background: #f5f6fa; border-radius: 6px; padding: 3px; margin-bottom: 12px; }
+.exam-tabs button { flex: 1; background: transparent; padding: 6px 0; font-size: 13px; color: #666; border-radius: 4px; }
+.exam-tabs button.active { background: #fff; color: #2750e8; font-weight: 500; box-shadow: 0 1px 3px rgba(0,0,0,0.05); }
+.exam-countdown { text-align: center; padding: 12px 0; background: linear-gradient(135deg, #fff7e8, #ffe9c8); border-radius: 6px; margin-bottom: 12px; }
+.exam-days { font-size: 28px; font-weight: 700; color: #ff7a45; line-height: 1; }
+.exam-label { font-size: 12px; color: #999; margin-top: 4px; }
+.exam-list { font-size: 13px; }
+.exam-list a { display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px dashed #f0f0f0; color: #555; cursor: pointer; }
+.exam-list a:last-child { border-bottom: none; }
+.exam-list a:hover { color: #2750e8; }
+.exam-list a .hot { font-size: 10px; background: #ff7a45; color: #fff; padding: 1px 5px; border-radius: 2px; margin-left: 4px; }
+
+.test-card { background: #fff; border-radius: 8px; padding: 16px; margin-bottom: 16px; }
+.test-item { display: flex; align-items: center; gap: 12px; padding: 10px 0; border-bottom: 1px solid #f5f5f5; cursor: pointer; }
+.test-item:last-child { border-bottom: none; }
+.test-item:hover .test-name { color: #2750e8; }
+.test-icon { width: 40px; height: 40px; border-radius: 8px; display: grid; place-items: center; font-size: 16px; font-weight: 700; color: #fff; flex-shrink: 0; }
+.test-icon.t1 { background: linear-gradient(135deg, #9b59b6, #6c3483); }
+.test-icon.t2 { background: linear-gradient(135deg, #ff7a45, #e8633a); }
+.test-icon.t3 { background: linear-gradient(135deg, #2750e8, #1a3bb8); }
+.test-info { flex: 1; }
+.test-name { font-size: 14px; font-weight: 500; color: #1a2942; }
+.test-meta { font-size: 11px; color: #999; margin-top: 2px; }
+.test-go { font-size: 12px; color: #2750e8; background: #f0f4ff; padding: 4px 10px; border-radius: 12px; }
+
+.company-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; }
+.company-item { background: #fafbfc; border: 1px solid #f0f0f0; border-radius: 6px; padding: 14px 10px; text-align: center; cursor: pointer; transition: all 0.2s; }
+.company-item:hover { border-color: #2750e8; transform: translateY(-2px); }
+.company-item .company-logo { margin: 0 auto 8px; width: 40px; height: 40px; font-size: 16px; }
+.company-item-name { font-size: 12px; color: #333; font-weight: 500; }
+.company-item-jobs { font-size: 11px; color: #999; margin-top: 2px; }
+
+.news-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.news-col h4 { font-size: 14px; font-weight: 700; color: #1a2942; margin-bottom: 12px; padding-bottom: 8px; border-bottom: 1px solid #f0f0f0; }
+.news-col ul { list-style: none; }
+.news-col li { display: flex; justify-content: space-between; padding: 8px 0; font-size: 13px; color: #555; cursor: pointer; }
+.news-col li:hover { color: #2750e8; }
+.news-col li .date { color: #999; font-size: 12px; }
+.news-col li .num { font-weight: 700; color: #ddd; margin-right: 8px; font-style: italic; width: 20px; display: inline-block; }
+.news-col li:nth-child(-n+3) .num { color: #ff7a45; }
+
+/* ========== 通用页面 Banner ========== */
+.page-banner { background: linear-gradient(135deg, #1a2942 0%, #2750e8 100%); color: #fff; padding: 50px 0; position: relative; overflow: hidden; }
+.page-banner.green { background: linear-gradient(135deg, #009a78 0%, #00d4a3 100%); }
+.page-banner.purple { background: linear-gradient(135deg, #6c3483 0%, #9b59b6 100%); }
+.page-banner.gold { background: linear-gradient(135deg, #9a7a32 0%, #c4a35a 100%); }
+.page-banner.orange { background: linear-gradient(135deg, #e8633a 0%, #ff7a45 100%); }
+.page-banner::before { content: ''; position: absolute; top: -100px; right: -100px; width: 400px; height: 400px; background: radial-gradient(circle, rgba(255,255,255,0.1), transparent 70%); }
+.banner-inner { max-width: 1280px; margin: 0 auto; padding: 0 24px; position: relative; display: flex; justify-content: space-between; align-items: center; }
+.banner-left h1 { font-size: 32px; font-weight: 700; margin-bottom: 12px; }
+.banner-left p { font-size: 15px; color: rgba(255,255,255,0.85); margin-bottom: 16px; }
+.banner-stats { display: flex; gap: 32px; margin-top: 20px; }
+.banner-stat { color: #fff; }
+.banner-stat-num { font-size: 28px; font-weight: 700; color: #ff7a45; }
+.banner-stat-lbl { font-size: 12px; color: rgba(255,255,255,0.7); }
+.banner-cta { background: #ff7a45; color: #fff; padding: 14px 32px; font-size: 16px; font-weight: 500; border-radius: 8px; box-shadow: 0 10px 30px rgba(255,122,69,0.3); }
+.banner-cta:hover { background: #e8633a; }
+
+/* ========== 筛选器 ========== */
+.filter-card { background: #fff; border-radius: 8px; padding: 20px 24px; margin-bottom: 16px; }
+.filter-row { display: grid; grid-template-columns: 80px 1fr auto; gap: 16px; align-items: start; padding: 12px 0; border-bottom: 1px dashed #f0f0f0; }
+.filter-row:last-child { border-bottom: none; }
+.filter-label { font-size: 13px; color: #999; padding-top: 6px; font-weight: 500; }
+.filter-options { display: flex; flex-wrap: wrap; gap: 6px; }
+.filter-options button { background: transparent; padding: 6px 14px; font-size: 13px; color: #555; border-radius: 4px; transition: all 0.2s; }
+.filter-options button:hover { color: #2750e8; }
+.filter-options button.active { background: #2750e8; color: #fff; }
+.filter-options button.orange.active { background: #ff7a45; }
+.filter-more { color: #2750e8; font-size: 13px; padding-top: 6px; cursor: pointer; }
+
+/* ========== 学历分层介绍卡 ========== */
+.tier-intro { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 16px; }
+.tier-intro-card { background: #fff; border-radius: 8px; padding: 24px; cursor: pointer; transition: all 0.3s; position: relative; overflow: hidden; border-top: 4px solid #2750e8; }
+.tier-intro-card.t2 { border-top-color: #ff7a45; }
+.tier-intro-card.t3 { border-top-color: #c4a35a; }
+.tier-intro-card:hover { transform: translateY(-4px); box-shadow: 0 8px 24px rgba(0,0,0,0.08); }
+.tier-intro-title { font-size: 18px; font-weight: 700; color: #1a2942; margin-bottom: 4px; }
+.tier-intro-share { font-size: 12px; color: #999; margin-bottom: 16px; }
+.tier-intro-feature { display: flex; align-items: center; gap: 8px; padding: 6px 0; font-size: 13px; color: #555; }
+.tier-intro-feature::before { content: '✓'; color: #00d4a3; font-weight: 700; }
+.tier-intro-num { position: absolute; top: 12px; right: 16px; font-size: 48px; font-weight: 900; color: #f5f6fa; line-height: 1; }
+
+/* ========== 考研考公专区 ========== */
+.exam-hero { background: #fff; border-radius: 8px; padding: 32px; margin-bottom: 16px; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 24px; }
+.exam-hero-item { text-align: center; padding: 24px 16px; border-radius: 8px; }
+.exam-hero-item.kao { background: linear-gradient(135deg, #f0f4ff, #e0e8ff); }
+.exam-hero-item.guo { background: linear-gradient(135deg, #fff7e8, #ffe9c8); }
+.exam-hero-item.sheng { background: linear-gradient(135deg, #e8fffa, #d4f5ec); }
+.exam-hero-days { font-size: 56px; font-weight: 900; line-height: 1; margin-bottom: 8px; }
+.exam-hero-item.kao .exam-hero-days { color: #2750e8; }
+.exam-hero-item.guo .exam-hero-days { color: #ff7a45; }
+.exam-hero-item.sheng .exam-hero-days { color: #009a78; }
+.exam-hero-label { font-size: 14px; color: #555; margin-bottom: 4px; font-weight: 500; }
+.exam-hero-date { font-size: 12px; color: #999; }
+
+/* ===== 资源四宫格 ===== */
+.resource-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.resource-card { background: #fff; border-radius: 8px; padding: 20px; text-align: center; cursor: pointer; transition: all 0.2s; border: 1px solid transparent; }
+.resource-card:hover { border-color: #2750e8; transform: translateY(-2px); box-shadow: 0 4px 12px rgba(0,0,0,0.06); }
+.resource-icon { width: 56px; height: 56px; margin: 0 auto 12px; border-radius: 12px; display: grid; place-items: center; font-size: 24px; color: #fff; font-weight: 700; }
+.resource-card:nth-child(1) .resource-icon { background: linear-gradient(135deg, #2750e8, #1a3bb8); }
+.resource-card:nth-child(2) .resource-icon { background: linear-gradient(135deg, #ff7a45, #e8633a); }
+.resource-card:nth-child(3) .resource-icon { background: linear-gradient(135deg, #00d4a3, #009a78); }
+.resource-card:nth-child(4) .resource-icon { background: linear-gradient(135deg, #9b59b6, #6c3483); }
+.resource-title { font-size: 15px; font-weight: 500; color: #1a2942; margin-bottom: 6px; }
+.resource-desc { font-size: 12px; color: #999; }
+
+/* ===== 课程卡 ===== */
+.course-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.course-card { background: #fff; border-radius: 8px; overflow: hidden; cursor: pointer; transition: all 0.2s; border: 1px solid #f0f0f0; }
+.course-card:hover { transform: translateY(-4px); box-shadow: 0 8px 20px rgba(0,0,0,0.08); }
+.course-cover { height: 140px; background: linear-gradient(135deg, #2750e8, #1a3bb8); position: relative; display: grid; place-items: center; color: #fff; font-size: 32px; font-weight: 700; }
+.course-cover.green { background: linear-gradient(135deg, #00d4a3, #009a78); }
+.course-cover.orange { background: linear-gradient(135deg, #ff7a45, #e8633a); }
+.course-cover.purple { background: linear-gradient(135deg, #9b59b6, #6c3483); }
+.course-cover.gold { background: linear-gradient(135deg, #c4a35a, #9a7a32); }
+.course-cover.red { background: linear-gradient(135deg, #e74c3c, #c0392b); }
+.course-cover.dark { background: linear-gradient(135deg, #2c3e50, #34495e); }
+.course-cover.cyan { background: linear-gradient(135deg, #00bcd4, #0097a7); }
+.course-badge { position: absolute; top: 12px; right: 12px; background: rgba(255,255,255,0.2); backdrop-filter: blur(10px); color: #fff; padding: 3px 8px; font-size: 11px; border-radius: 4px; }
+.course-info { padding: 14px; }
+.course-name { font-size: 14px; font-weight: 500; color: #1a2942; line-height: 1.4; margin-bottom: 8px; min-height: 40px; }
+.course-meta { display: flex; justify-content: space-between; align-items: center; font-size: 12px; }
+.course-price { color: #ff7a45; font-weight: 700; font-size: 16px; }
+.course-students { color: #999; }
+
+/* ===== 心理护航专区 ===== */
+.mind-hero { display: grid; grid-template-columns: 2fr 1fr; gap: 16px; margin-bottom: 16px; }
+.mind-main-card { background: linear-gradient(135deg, #009a78 0%, #00d4a3 100%); border-radius: 12px; padding: 32px; color: #fff; position: relative; overflow: hidden; }
+.mind-main-card::before { content: '心'; position: absolute; right: -40px; bottom: -60px; font-size: 280px; font-weight: 900; color: rgba(255,255,255,0.08); line-height: 1; }
+.mind-tag { display: inline-block; background: rgba(255,255,255,0.2); padding: 4px 12px; border-radius: 12px; font-size: 12px; margin-bottom: 16px; backdrop-filter: blur(10px); }
+.mind-h2 { font-size: 28px; font-weight: 700; margin-bottom: 12px; }
+.mind-p { font-size: 14px; opacity: 0.9; margin-bottom: 24px; line-height: 1.8; max-width: 480px; }
+.mind-actions { display: flex; gap: 12px; position: relative; z-index: 1; }
+.mind-actions button { padding: 12px 24px; font-size: 14px; font-weight: 500; border-radius: 6px; }
+.mind-actions button.primary { background: #fff; color: #009a78; }
+.mind-actions button.ghost { background: rgba(255,255,255,0.1); color: #fff; border: 1px solid rgba(255,255,255,0.3); }
+
+.mind-stats-card { background: #fff; border-radius: 12px; padding: 24px; }
+.mind-stats-title { font-size: 14px; font-weight: 700; color: #1a2942; margin-bottom: 16px; }
+.mind-stat-item { padding: 12px 0; border-bottom: 1px dashed #f0f0f0; display: flex; justify-content: space-between; align-items: center; }
+.mind-stat-item:last-child { border-bottom: none; }
+.mind-stat-lbl { font-size: 13px; color: #666; }
+.mind-stat-val { font-size: 18px; font-weight: 700; color: #009a78; }
+
+.scale-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.scale-card { background: #fff; border-radius: 8px; padding: 24px; border: 1px solid #f0f0f0; transition: all 0.2s; cursor: pointer; }
+.scale-card:hover { border-color: #009a78; transform: translateY(-2px); }
+.scale-name { font-size: 16px; font-weight: 700; color: #009a78; margin-bottom: 4px; }
+.scale-full { font-size: 12px; color: #999; margin-bottom: 12px; }
+.scale-desc { font-size: 13px; color: #555; line-height: 1.7; margin-bottom: 16px; }
+.scale-meta { display: flex; justify-content: space-between; padding-top: 12px; border-top: 1px solid #f5f5f5; font-size: 12px; color: #999; }
+.scale-meta strong { color: #009a78; }
+
+/* ===== 心理护航页 v2 ===== */
+.mind-page-bg { background: linear-gradient(180deg, #f0fff4 0%, #fafff8 30%, #f5f6fa 100%); padding-bottom: 60px; }
+.mind-hero-v2 { padding: 60px 0 40px; position: relative; overflow: hidden; }
+.mind-hero-v2::before { content: ''; position: absolute; top: 40px; right: 10%; width: 280px; height: 280px; background: radial-gradient(circle, rgba(0,212,163,0.15), transparent 60%); border-radius: 50%; }
+.mind-hero-v2::after { content: ''; position: absolute; bottom: -50px; left: 5%; width: 200px; height: 200px; background: radial-gradient(circle, rgba(255,200,150,0.2), transparent 60%); border-radius: 50%; }
+.mind-hero-inner { max-width: 1280px; margin: 0 auto; padding: 0 24px; position: relative; text-align: center; }
+.mind-hero-leaf { font-size: 48px; margin-bottom: 16px; display: inline-block; animation: float 3s ease-in-out infinite; }
+@keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+.mind-hero-title { font-size: 38px; font-weight: 700; color: #1a4d3f; margin-bottom: 16px; line-height: 1.3; }
+.mind-hero-title em { font-style: normal; color: #00a684; position: relative; display: inline-block; }
+.mind-hero-title em::after { content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 10px; background: rgba(0,212,163,0.2); z-index: -1; }
+.mind-hero-sub { font-size: 16px; color: #5a7066; max-width: 580px; margin: 0 auto 32px; line-height: 1.8; }
+.mind-hero-tags { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-bottom: 32px; }
+.mind-hero-tag { background: rgba(255,255,255,0.7); backdrop-filter: blur(10px); padding: 8px 18px; border-radius: 20px; font-size: 13px; color: #00a684; border: 1px solid rgba(0,212,163,0.2); }
+.mind-hero-cta { display: flex; gap: 16px; justify-content: center; }
+.mind-cta-primary { background: linear-gradient(135deg, #00d4a3, #00a684); color: #fff; padding: 14px 32px; border-radius: 30px; font-size: 15px; font-weight: 500; box-shadow: 0 8px 24px rgba(0,166,132,0.3); transition: all 0.3s; }
+.mind-cta-primary:hover { transform: translateY(-2px); box-shadow: 0 12px 30px rgba(0,166,132,0.4); }
+.mind-cta-ghost { background: rgba(255,255,255,0.9); color: #00a684; padding: 14px 32px; border-radius: 30px; font-size: 15px; font-weight: 500; border: 1px solid rgba(0,212,163,0.3); transition: all 0.3s; }
+.mind-cta-ghost:hover { background: #fff; border-color: #00a684; }
+
+/* 心情卡 */
+.mood-section { max-width: 1280px; margin: 0 auto 24px; padding: 0 24px; }
+.mood-card { background: #fff; border-radius: 20px; padding: 32px; box-shadow: 0 4px 24px rgba(0,0,0,0.04); display: grid; grid-template-columns: 1fr 1.5fr; gap: 32px; align-items: center; }
+.mood-left h3 { font-size: 22px; color: #1a4d3f; margin-bottom: 8px; font-weight: 700; }
+.mood-left p { font-size: 14px; color: #6a8074; margin-bottom: 20px; line-height: 1.7; }
+.mood-emojis { display: flex; gap: 8px; flex-wrap: wrap; }
+.mood-emoji { background: #f5fbf8; padding: 12px 16px; border-radius: 16px; font-size: 13px; color: #5a7066; cursor: pointer; transition: all 0.2s; display: flex; flex-direction: column; align-items: center; gap: 4px; min-width: 64px; border: 2px solid transparent; }
+.mood-emoji:hover { background: #e8f8f0; border-color: #00d4a3; transform: translateY(-2px); }
+.mood-emoji .emoji-face { font-size: 28px; }
+.mood-right { background: linear-gradient(135deg, #e8f8f0, #d4f5e8); border-radius: 16px; padding: 24px; position: relative; overflow: hidden; }
+.mood-right::before { content: '🌱'; position: absolute; right: 20px; bottom: 10px; font-size: 80px; opacity: 0.15; }
+.mood-right-tag { display: inline-block; background: rgba(0,166,132,0.15); color: #00a684; padding: 4px 12px; border-radius: 12px; font-size: 12px; margin-bottom: 12px; }
+.mood-right h4 { font-size: 17px; color: #1a4d3f; margin-bottom: 10px; }
+.mood-right p { font-size: 13px; color: #5a7066; line-height: 1.8; margin-bottom: 16px; }
+.mood-right-stats { display: flex; gap: 20px; font-size: 12px; color: #6a8074; }
+.mood-right-stats strong { color: #00a684; font-size: 16px; }
+
+/* Q&A 学长学姐问答 */
+.qa-section { max-width: 1280px; margin: 0 auto 24px; padding: 0 24px; }
+.qa-section-head { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 20px; }
+.qa-section-title { font-size: 24px; font-weight: 700; color: #1a4d3f; }
+.qa-section-title .accent { color: #00a684; }
+.qa-section-sub { font-size: 14px; color: #6a8074; margin-top: 6px; }
+.qa-tabs { display: flex; gap: 8px; }
+.qa-tab { background: #fff; color: #6a8074; padding: 8px 18px; border-radius: 20px; font-size: 13px; cursor: pointer; transition: all 0.2s; border: 1px solid #e8f0ec; }
+.qa-tab.active { background: linear-gradient(135deg, #00d4a3, #00a684); color: #fff; border-color: transparent; }
+.qa-tab:hover { border-color: #00d4a3; color: #00a684; }
+.qa-tab.active:hover { color: #fff; }
+
+.qa-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.qa-card { background: #fff; border-radius: 16px; padding: 24px; transition: all 0.3s; cursor: pointer; position: relative; overflow: hidden; border: 1px solid #f0f5f2; }
+.qa-card:hover { transform: translateY(-4px); box-shadow: 0 12px 30px rgba(0,166,132,0.1); border-color: #d4f5e8; }
+.qa-card-tag { display: inline-block; padding: 3px 10px; border-radius: 10px; font-size: 11px; font-weight: 500; margin-bottom: 12px; }
+.qa-tag-mianshi { background: #fff0e8; color: #e8633a; }
+.qa-tag-kaoyan { background: #e8f1ff; color: #2750e8; }
+.qa-tag-zeye { background: #f5edd9; color: #9a7a32; }
+.qa-tag-renji { background: #fef0f5; color: #c0398e; }
+.qa-tag-zixin { background: #e8f8f0; color: #00a684; }
+
+.qa-question { font-size: 16px; font-weight: 600; color: #1a4d3f; line-height: 1.5; margin-bottom: 14px; }
+.qa-question::before { content: 'Q'; display: inline-block; width: 22px; height: 22px; background: #fff0e8; color: #e8633a; border-radius: 50%; font-size: 12px; font-weight: 700; text-align: center; line-height: 22px; margin-right: 8px; }
+.qa-answer { font-size: 13px; color: #5a7066; line-height: 1.8; padding-left: 30px; position: relative; margin-bottom: 16px; }
+.qa-answer::before { content: 'A'; position: absolute; left: 0; top: 0; width: 22px; height: 22px; background: #e8f8f0; color: #00a684; border-radius: 50%; font-size: 12px; font-weight: 700; text-align: center; line-height: 22px; }
+.qa-answer-text { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+
+.qa-author { display: flex; align-items: center; gap: 10px; padding-top: 14px; border-top: 1px dashed #f0f5f2; }
+.qa-avatar { width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; color: #fff; font-weight: 700; font-size: 14px; flex-shrink: 0; }
+.qa-avatar.av1 { background: linear-gradient(135deg, #00d4a3, #00a684); }
+.qa-avatar.av2 { background: linear-gradient(135deg, #ff7a45, #e8633a); }
+.qa-avatar.av3 { background: linear-gradient(135deg, #2750e8, #1a3bb8); }
+.qa-avatar.av4 { background: linear-gradient(135deg, #9b59b6, #6c3483); }
+.qa-avatar.av5 { background: linear-gradient(135deg, #c4a35a, #9a7a32); }
+.qa-avatar.av6 { background: linear-gradient(135deg, #c0398e, #8e2868); }
+.qa-author-info { flex: 1; min-width: 0; }
+.qa-author-name { font-size: 13px; font-weight: 500; color: #1a4d3f; }
+.qa-author-school { font-size: 11px; color: #8a9d93; margin-top: 2px; }
+.qa-stats { display: flex; gap: 12px; font-size: 12px; color: #8a9d93; }
+.qa-stats span { display: flex; align-items: center; gap: 3px; }
+
+.qa-ask-card { background: linear-gradient(135deg, #e8f8f0, #d4f5e8); border-radius: 16px; padding: 28px; text-align: center; grid-column: span 2; }
+.qa-ask-title { font-size: 18px; color: #1a4d3f; margin-bottom: 8px; font-weight: 700; }
+.qa-ask-sub { font-size: 13px; color: #5a7066; margin-bottom: 20px; }
+.qa-ask-btn { background: #fff; color: #00a684; padding: 12px 28px; border-radius: 24px; font-size: 14px; font-weight: 500; border: 1px solid #00a684; transition: all 0.2s; }
+.qa-ask-btn:hover { background: #00a684; color: #fff; }
+
+/* 心理服务 4 大入口 */
+.mind-services { max-width: 1280px; margin: 0 auto 24px; padding: 0 24px; }
+.mind-services-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.mind-service-card { background: #fff; border-radius: 16px; padding: 24px 20px; text-align: center; cursor: pointer; transition: all 0.3s; border: 1px solid #f0f5f2; position: relative; overflow: hidden; }
+.mind-service-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: linear-gradient(90deg, #00d4a3, #00a684); transform: scaleX(0); transform-origin: left; transition: transform 0.3s; }
+.mind-service-card:hover { transform: translateY(-6px); box-shadow: 0 16px 36px rgba(0,166,132,0.12); }
+.mind-service-card:hover::before { transform: scaleX(1); }
+.mind-service-icon { width: 64px; height: 64px; margin: 0 auto 16px; border-radius: 20px; display: grid; place-items: center; font-size: 32px; background: linear-gradient(135deg, #e8f8f0, #d4f5e8); }
+.mind-service-card.s2 .mind-service-icon { background: linear-gradient(135deg, #fff5e8, #ffead4); }
+.mind-service-card.s3 .mind-service-icon { background: linear-gradient(135deg, #e8f1ff, #d4e2ff); }
+.mind-service-card.s4 .mind-service-icon { background: linear-gradient(135deg, #fef0f5, #fde0eb); }
+.mind-service-name { font-size: 16px; font-weight: 700; color: #1a4d3f; margin-bottom: 6px; }
+.mind-service-desc { font-size: 12px; color: #6a8074; line-height: 1.6; }
+
+/* 心理课堂 */
+.mind-course-section { max-width: 1280px; margin: 0 auto 24px; padding: 0 24px; }
+.mind-course-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; }
+
+/* 合规保障 */
+.mind-promise { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+.promise-card { background: linear-gradient(135deg, #fff, #f0fff8); border: 1px solid #d4f5e8; border-radius: 20px; padding: 32px; display: flex; align-items: center; gap: 24px; }
+.promise-icon-big { font-size: 56px; flex-shrink: 0; }
+.promise-content h4 { font-size: 18px; color: #1a4d3f; margin-bottom: 8px; font-weight: 700; }
+.promise-content p { font-size: 13px; color: #5a7066; line-height: 1.8; }
+.promise-tags { display: flex; gap: 8px; margin-top: 12px; flex-wrap: wrap; }
+.promise-tag { background: #fff; padding: 4px 12px; border-radius: 12px; font-size: 12px; color: #00a684; border: 1px solid #d4f5e8; }
+
+/* ===== AI 模拟面试浮窗 ===== */
+.ai-fab { position: fixed; bottom: 32px; right: 32px; z-index: 200; }
+.ai-fab-btn { background: linear-gradient(135deg, #2750e8 0%, #6c3483 100%); color: #fff; padding: 14px 22px; border-radius: 40px; font-size: 14px; font-weight: 500; box-shadow: 0 12px 32px rgba(39,80,232,0.35); display: flex; align-items: center; gap: 10px; cursor: pointer; transition: all 0.3s; border: none; font-family: inherit; }
+.ai-fab-btn:hover { transform: translateY(-3px) scale(1.02); box-shadow: 0 16px 40px rgba(39,80,232,0.45); }
+.ai-fab-icon { width: 28px; height: 28px; background: rgba(255,255,255,0.2); border-radius: 50%; display: grid; place-items: center; font-size: 14px; backdrop-filter: blur(10px); animation: pulse-ai 2s infinite; }
+@keyframes pulse-ai { 0%, 100% { box-shadow: 0 0 0 0 rgba(255,255,255,0.4); } 50% { box-shadow: 0 0 0 8px rgba(255,255,255,0); } }
+.ai-fab-badge { position: absolute; top: -6px; right: -4px; background: #ff7a45; color: #fff; font-size: 10px; padding: 2px 6px; border-radius: 10px; font-weight: 500; }
+
+/* AI 弹窗 */
+.ai-modal { position: fixed; inset: 0; background: rgba(10,21,50,0.6); z-index: 1001; display: none; align-items: center; justify-content: center; padding: 24px; backdrop-filter: blur(4px); }
+.ai-modal.show { display: flex; }
+.ai-modal-inner { background: #fff; border-radius: 20px; max-width: 680px; width: 100%; max-height: 90vh; overflow: hidden; display: flex; flex-direction: column; }
+.ai-modal-header { background: linear-gradient(135deg, #2750e8 0%, #6c3483 100%); color: #fff; padding: 24px 28px; position: relative; }
+.ai-modal-header::before { content: ''; position: absolute; top: -50px; right: -50px; width: 180px; height: 180px; background: radial-gradient(circle, rgba(255,255,255,0.2), transparent 60%); border-radius: 50%; }
+.ai-modal-close { position: absolute; top: 16px; right: 16px; width: 32px; height: 32px; background: rgba(255,255,255,0.15); border-radius: 50%; display: grid; place-items: center; cursor: pointer; color: #fff; backdrop-filter: blur(10px); transition: all 0.2s; z-index: 1; }
+.ai-modal-close:hover { background: rgba(255,255,255,0.3); }
+.ai-modal-title { font-size: 22px; font-weight: 700; margin-bottom: 6px; display: flex; align-items: center; gap: 10px; position: relative; z-index: 1; }
+.ai-modal-tag { background: rgba(255,255,255,0.2); padding: 3px 10px; border-radius: 12px; font-size: 11px; font-weight: 500; backdrop-filter: blur(10px); }
+.ai-modal-sub { font-size: 13px; opacity: 0.85; position: relative; z-index: 1; }
+
+.ai-modal-body { padding: 24px 28px; overflow-y: auto; }
+.ai-chat { background: linear-gradient(180deg, #f5f7fb, #fff); border-radius: 12px; padding: 20px; margin-bottom: 20px; min-height: 280px; max-height: 320px; overflow-y: auto; }
+.ai-msg { margin-bottom: 16px; display: flex; gap: 10px; }
+.ai-msg.user { flex-direction: row-reverse; }
+.ai-msg-avatar { width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; font-size: 14px; font-weight: 700; flex-shrink: 0; }
+.ai-msg-avatar.ai { background: linear-gradient(135deg, #2750e8, #6c3483); color: #fff; }
+.ai-msg-avatar.user { background: linear-gradient(135deg, #ff7a45, #e8633a); color: #fff; }
+.ai-msg-bubble { background: #fff; padding: 12px 16px; border-radius: 14px; font-size: 13px; line-height: 1.7; max-width: 80%; box-shadow: 0 2px 8px rgba(0,0,0,0.04); border: 1px solid #f0f0f0; }
+.ai-msg.user .ai-msg-bubble { background: linear-gradient(135deg, #ff7a45, #e8633a); color: #fff; border: none; }
+.ai-msg-bubble.typing { color: #999; font-style: italic; }
+
+.ai-scene-picker { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-bottom: 16px; }
+.ai-scene { background: #fff; border: 1.5px solid #e8eaf0; border-radius: 10px; padding: 14px 10px; text-align: center; cursor: pointer; transition: all 0.2s; }
+.ai-scene:hover, .ai-scene.active { border-color: #2750e8; background: #f0f4ff; }
+.ai-scene-emoji { font-size: 22px; margin-bottom: 4px; }
+.ai-scene-name { font-size: 12px; color: #555; font-weight: 500; }
+.ai-scene.active .ai-scene-name { color: #2750e8; }
+
+.ai-input-row { display: flex; gap: 10px; }
+.ai-input { flex: 1; padding: 12px 16px; border: 1.5px solid #e8eaf0; border-radius: 24px; font-size: 14px; outline: none; font-family: inherit; transition: border-color 0.2s; }
+.ai-input:focus { border-color: #2750e8; }
+.ai-send { background: linear-gradient(135deg, #2750e8, #6c3483); color: #fff; padding: 0 24px; border-radius: 24px; font-size: 14px; font-weight: 500; cursor: pointer; }
+
+.ai-features { background: #f5f7fb; padding: 16px 20px; border-radius: 12px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 16px; }
+.ai-feature { text-align: center; font-size: 11px; color: #666; }
+.ai-feature-num { font-size: 18px; font-weight: 700; color: #2750e8; margin-bottom: 2px; }
+
+/* ===== 测评页 ===== */
+.test-hero-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 16px; }
+.test-hero-card { padding: 32px; border-radius: 12px; color: #fff; cursor: pointer; transition: all 0.3s; position: relative; overflow: hidden; }
+.test-hero-card.mbti { background: linear-gradient(135deg, #6c3483, #9b59b6); }
+.test-hero-card.holland { background: linear-gradient(135deg, #e8633a, #ff7a45); }
+.test-hero-card.anchor { background: linear-gradient(135deg, #1a3bb8, #2750e8); }
+.test-hero-card:hover { transform: translateY(-4px); box-shadow: 0 12px 30px rgba(0,0,0,0.15); }
+.test-hero-card::before { content: ''; position: absolute; right: -50px; bottom: -50px; width: 180px; height: 180px; background: radial-gradient(circle, rgba(255,255,255,0.15), transparent 70%); }
+.test-hero-name { font-size: 24px; font-weight: 700; margin-bottom: 8px; }
+.test-hero-full { font-size: 12px; opacity: 0.8; margin-bottom: 24px; }
+.test-hero-desc { font-size: 13px; line-height: 1.8; opacity: 0.95; margin-bottom: 28px; }
+.test-hero-info { display: flex; justify-content: space-between; align-items: center; padding-top: 16px; border-top: 1px solid rgba(255,255,255,0.2); }
+.test-hero-info-stat { font-size: 12px; opacity: 0.85; }
+.test-hero-info-stat strong { font-size: 20px; font-weight: 700; }
+.test-hero-btn { background: rgba(255,255,255,0.95); color: #1a2942; padding: 8px 18px; border-radius: 6px; font-size: 13px; font-weight: 500; }
+
+/* 16人格预览 */
+.mbti-types { display: grid; grid-template-columns: repeat(8, 1fr); gap: 8px; }
+.mbti-type { background: #fafbfc; border: 1px solid #f0f0f0; border-radius: 6px; padding: 14px 8px; text-align: center; cursor: pointer; transition: all 0.2s; }
+.mbti-type:hover { border-color: #9b59b6; transform: translateY(-2px); }
+.mbti-code { font-size: 16px; font-weight: 700; color: #6c3483; }
+.mbti-label { font-size: 11px; color: #999; margin-top: 2px; }
+
+/* ===== 校友圈 ===== */
+.feed-grid { display: grid; grid-template-columns: 2fr 1fr; gap: 16px; }
+.post-card { background: #fff; border-radius: 8px; padding: 20px; margin-bottom: 12px; }
+.post-head { display: flex; gap: 12px; margin-bottom: 12px; }
+.post-avatar { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; color: #fff; font-weight: 700; font-size: 16px; flex-shrink: 0; }
+.post-avatar.a1 { background: linear-gradient(135deg, #2750e8, #1a3bb8); }
+.post-avatar.a2 { background: linear-gradient(135deg, #ff7a45, #e8633a); }
+.post-avatar.a3 { background: linear-gradient(135deg, #00d4a3, #009a78); }
+.post-avatar.a4 { background: linear-gradient(135deg, #9b59b6, #6c3483); }
+.post-author { display: flex; flex-direction: column; }
+.post-name { font-size: 14px; font-weight: 500; color: #1a2942; }
+.post-school { font-size: 12px; color: #999; margin-top: 2px; }
+.post-tier { display: inline-block; font-size: 10px; padding: 1px 6px; border-radius: 3px; margin-left: 6px; }
+.post-content { font-size: 14px; color: #333; line-height: 1.7; margin-bottom: 12px; }
+.post-actions { display: flex; gap: 24px; padding-top: 12px; border-top: 1px solid #f5f5f5; font-size: 13px; color: #999; }
+.post-actions span { cursor: pointer; }
+.post-actions span:hover { color: #2750e8; }
+
+/* ===== HR 端简版 ===== */
+.hr-banner { background: linear-gradient(135deg, #ff7a45 0%, #e8633a 100%); padding: 60px 0; color: #fff; position: relative; overflow: hidden; }
+.hr-banner-inner { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+.hr-banner h1 { font-size: 36px; margin-bottom: 16px; font-weight: 700; }
+.hr-banner p { font-size: 16px; opacity: 0.9; max-width: 600px; margin-bottom: 24px; }
+
+/* ===== 底部 ===== */
+footer { background: #1a2942; color: rgba(255,255,255,0.7); margin-top: 40px; padding: 40px 0 20px; font-size: 13px; }
+.footer-inner { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+.footer-cities { padding-bottom: 24px; border-bottom: 1px solid rgba(255,255,255,0.1); margin-bottom: 24px; }
+.footer-cities-title { font-size: 13px; color: rgba(255,255,255,0.5); margin-bottom: 12px; }
+.footer-cities-list { display: flex; flex-wrap: wrap; gap: 8px 16px; }
+.footer-cities-list a { color: rgba(255,255,255,0.7); font-size: 13px; cursor: pointer; }
+.footer-cities-list a:hover { color: #ff7a45; }
+
+.footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr 1fr; gap: 40px; margin-bottom: 24px; }
+.footer-brand .logo-cn { color: #fff; }
+.footer-brand .logo-en { color: rgba(255,255,255,0.4); }
+.footer-slogan { margin-top: 16px; color: rgba(255,255,255,0.85); font-weight: 500; font-size: 14px; padding-left: 12px; border-left: 3px solid #ff7a45; }
+.footer-contact { margin-top: 16px; font-size: 12px; color: rgba(255,255,255,0.5); line-height: 1.8; }
+.footer-col h5 { font-size: 14px; color: #fff; margin-bottom: 14px; font-weight: 500; }
+.footer-col a { display: block; padding: 4px 0; color: rgba(255,255,255,0.6); font-size: 13px; cursor: pointer; }
+.footer-col a:hover { color: #ff7a45; }
+.footer-bottom { text-align: center; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.1); color: rgba(255,255,255,0.4); font-size: 12px; }
+
+/* ===== 弹窗 ===== */
+.modal-overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.5); z-index: 1000; display: none; align-items: center; justify-content: center; padding: 24px; }
+.modal-overlay.show { display: flex; }
+.modal { background: #fff; border-radius: 12px; max-width: 500px; width: 100%; padding: 32px; position: relative; }
+.modal-close { position: absolute; top: 12px; right: 12px; width: 32px; height: 32px; background: #f5f6fa; border-radius: 50%; display: grid; place-items: center; cursor: pointer; font-size: 16px; }
+.modal-close:hover { background: #ff7a45; color: #fff; }
+.modal h3 { font-size: 22px; margin-bottom: 8px; color: #1a2942; }
+.modal p { color: #666; margin-bottom: 20px; }
+.modal-tabs { display: flex; gap: 0; border-bottom: 1px solid #f0f0f0; margin-bottom: 20px; }
+.modal-tabs button { padding: 10px 0; background: transparent; margin-right: 32px; font-size: 15px; color: #999; border-bottom: 2px solid transparent; margin-bottom: -1px; }
+.modal-tabs button.active { color: #2750e8; border-color: #2750e8; font-weight: 500; }
+.form-group { margin-bottom: 16px; }
+.form-group label { display: block; font-size: 13px; color: #555; margin-bottom: 6px; }
+.form-group input { width: 100%; padding: 12px 14px; border: 1px solid #e0e0e0; border-radius: 6px; font-size: 14px; font-family: inherit; outline: none; transition: border-color 0.2s; }
+.form-group input:focus { border-color: #2750e8; }
+.form-submit { width: 100%; background: #2750e8; color: #fff; padding: 14px; font-size: 15px; font-weight: 500; border-radius: 6px; margin-top: 8px; }
+.form-submit:hover { background: #1a3bb8; }
+.form-tips { font-size: 12px; color: #999; text-align: center; margin-top: 12px; }
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1024px) {
+  .main { grid-template-columns: 1fr; }
+  .job-grid, .news-grid { grid-template-columns: 1fr; }
+  .entry-cards { grid-template-columns: 1fr 1fr; }
+  .company-grid { grid-template-columns: repeat(3, 1fr); }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .nav-menu { display: none; }
+  .tier-intro, .resource-grid, .course-grid, .scale-grid, .test-hero-grid, .exam-hero { grid-template-columns: 1fr; }
+  .mbti-types { grid-template-columns: repeat(4, 1fr); }
+  .feed-grid, .mind-hero { grid-template-columns: 1fr; }
+  .banner-inner { flex-direction: column; gap: 24px; align-items: flex-start; }
+}
+</style>
+</head>
+<body>
+
+<!-- 顶部公告条 -->
+<div class="top-bar">
+  <div class="top-bar-inner">
+    <div class="top-bar-left">
+      <span><i>●</i> 2026 春招季火热进行中，已有 12.6 万岗位入驻</span>
+      <span>合作高校已突破 200 所</span>
+    </div>
+    <div class="top-bar-right">
+      <a onclick="alert(&#39;扫码下载 APP 体验更多功能&#39;)">App 下载</a>
+      <a onclick="alert(&#39;客服在线时间：9:00-21:00\\n热线：400-XXX-XXXX&#39;)">客服中心</a>
+      <a onclick="goto(&#39;hr&#39;)">高校合作</a>
+      <a onclick="goto(&#39;hr&#39;)">企业入驻</a>
+    </div>
+  </div>
+</div>
+
+<!-- 主导航 -->
+<nav class="nav">
+  <div class="nav-inner">
+    <div class="logo" onclick="goto(&#39;home&#39;)">
+      <div class="logo-mark">职</div>
+      <div class="logo-text">
+        <span class="logo-cn">职心汇</span>
+        <span class="logo-en">ZHIXINHUI</span>
+      </div>
+    </div>
+    <div class="nav-menu" id="navMenu">
+      <a data-page="home" class="active">首页</a>
+      <a data-page="jobs" class="">分层求职</a>
+      <a data-page="kaoyan" class="">考研专区</a>
+      <a data-page="kaogong" class="">考公考编</a>
+      <a data-page="test" class="">职业测评 <span class="new">新</span></a>
+      <a data-page="mind" class="">心理护航 <span class="new">独家</span></a>
+      <a data-page="course" class="">课程中心</a>
+      <a data-page="circle" class="">校友圈</a>
+    </div>
+    <div class="nav-right">
+      <button class="nav-btn" onclick="openModal(&#39;login&#39;)">登录</button>
+      <button class="nav-btn primary" onclick="openModal(&#39;register&#39;)">注册</button>
+      <button class="nav-btn boss" onclick="goto(&#39;hr&#39;)">我是 HR</button>
+    </div>
+  </div>
+</nav>
+
+<!-- ==================== 首页 ==================== -->
+<div class="page active" id="page-home">
+
+<section class="hero">
+  <div class="hero-inner">
+    <div class="tier-switch">
+      <button style="cursor:default;">请选择你的学历层次:</button>
+      <button>专科</button>
+      <button class="active">本科</button>
+      <button>985 / 211</button>
+      <button>研究生</button>
+    </div>
+    
+    <h1 class="hero-title">为 <span class="hl">普通本科生</span> 精准匹配岗位与备考路径</h1>
+    <p class="hero-sub">已为你筛选 26,847 个适配岗位 · 1,283 所考研院校 · 5,672 个考公岗位</p>
+
+    <div class="search-box">
+      <select class="search-select">
+        <option>找工作</option><option>找实习</option><option>考研院校</option><option>考公岗位</option><option>课程</option>
+      </select>
+      <input class="search-input" placeholder="搜索职位、公司、院校或专业...">
+      <button class="search-btn">🔍 搜索</button>
+    </div>
+
+    <div class="hot-words">
+      <span>热门搜索:</span>
+      <a onclick="goto(&#39;jobs&#39;)">国企校招</a><a onclick="goto(&#39;jobs&#39;)">大厂实习</a>
+      <a onclick="goto(&#39;kaoyan&#39;)">考研复试</a><a onclick="goto(&#39;kaogong&#39;)">省考报名</a>
+      <a onclick="goto(&#39;kaogong&#39;)">选调生</a><a onclick="goto(&#39;test&#39;)">MBTI 测评</a>
+      <a onclick="goto(&#39;course&#39;)">简历精修</a>
+    </div>
+
+    <div class="entry-cards">
+      <div class="entry-card" onclick="goto(&#39;jobs&#39;)">
+        <div class="entry-icon">分</div>
+        <div class="entry-info"><div class="entry-title">分层求职 <span class="entry-badge">核心</span></div><div class="entry-desc">按学历精准推岗位</div></div>
+      </div>
+      <div class="entry-card" onclick="goto(&#39;kaoyan&#39;)">
+        <div class="entry-icon">考</div>
+        <div class="entry-info"><div class="entry-title">考研考公</div><div class="entry-desc">择校 + 真题 + 报名</div></div>
+      </div>
+      <div class="entry-card" onclick="goto(&#39;mind&#39;)">
+        <div class="entry-icon">心</div>
+        <div class="entry-info"><div class="entry-title">心理护航 <span class="entry-badge">独家</span></div><div class="entry-desc">AI 监测情绪状态</div></div>
+      </div>
+      <div class="entry-card" onclick="goto(&#39;test&#39;)">
+        <div class="entry-icon">测</div>
+        <div class="entry-info"><div class="entry-title">职业测评</div><div class="entry-desc">MBTI / 霍兰德 / 锚</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="main">
+  <div class="content">
+
+    <div class="section-card">
+      <div class="section-head">
+        <div class="section-title">热门岗位分类</div>
+        <a class="section-link" onclick="goto(&#39;jobs&#39;)">查看全部岗位 →</a>
+      </div>
+      <div class="cate-rows">
+        <div class="cate-row">
+          <div class="cate-name">互联网</div>
+          <div class="cate-tags">
+            <a class="hot" onclick="goto(&#39;jobs&#39;)">前端开发</a><a class="hot" onclick="goto(&#39;jobs&#39;)">Java 后端</a><a onclick="goto(&#39;jobs&#39;)">算法工程师</a>
+            <a onclick="goto(&#39;jobs&#39;)">产品经理</a><a onclick="goto(&#39;jobs&#39;)">UI 设计</a><a onclick="goto(&#39;jobs&#39;)">运营</a><a onclick="goto(&#39;jobs&#39;)">测试</a>
+            <a onclick="goto(&#39;jobs&#39;)">大数据</a><a onclick="goto(&#39;jobs&#39;)">游戏策划</a><a onclick="goto(&#39;jobs&#39;)">技术支持</a>
+          </div>
+        </div>
+        <div class="cate-row">
+          <div class="cate-name">央企国企</div>
+          <div class="cate-tags">
+            <a class="hot" onclick="goto(&#39;jobs&#39;)">中国烟草</a><a class="hot" onclick="goto(&#39;jobs&#39;)">国家电网</a><a onclick="goto(&#39;jobs&#39;)">中石油</a>
+            <a onclick="goto(&#39;jobs&#39;)">中国移动</a><a onclick="goto(&#39;jobs&#39;)">中国铁路</a><a onclick="goto(&#39;jobs&#39;)">中国邮政</a>
+            <a onclick="goto(&#39;jobs&#39;)">中粮集团</a><a onclick="goto(&#39;jobs&#39;)">中国建筑</a><a onclick="goto(&#39;jobs&#39;)">五大行</a>
+          </div>
+        </div>
+        <div class="cate-row">
+          <div class="cate-name">公务员</div>
+          <div class="cate-tags">
+            <a class="hot" onclick="goto(&#39;kaogong&#39;)">国考</a><a class="hot" onclick="goto(&#39;kaogong&#39;)">省考</a><a class="hot" onclick="goto(&#39;kaogong&#39;)">选调生</a>
+            <a onclick="goto(&#39;kaogong&#39;)">三支一扶</a><a onclick="goto(&#39;kaogong&#39;)">事业单位</a><a onclick="goto(&#39;kaogong&#39;)">教师编</a>
+            <a onclick="goto(&#39;kaogong&#39;)">公安特警</a><a onclick="goto(&#39;kaogong&#39;)">海关</a><a onclick="goto(&#39;kaogong&#39;)">税务</a>
+          </div>
+        </div>
+        <div class="cate-row">
+          <div class="cate-name">金融财会</div>
+          <div class="cate-tags">
+            <a onclick="goto(&#39;jobs&#39;)">银行校招</a><a onclick="goto(&#39;jobs&#39;)">证券</a><a onclick="goto(&#39;jobs&#39;)">保险</a><a onclick="goto(&#39;jobs&#39;)">基金</a>
+            <a onclick="goto(&#39;jobs&#39;)">财务会计</a><a onclick="goto(&#39;jobs&#39;)">审计</a><a onclick="goto(&#39;jobs&#39;)">投行</a><a onclick="goto(&#39;jobs&#39;)">风控</a>
+          </div>
+        </div>
+        <div class="cate-row">
+          <div class="cate-name">制造业</div>
+          <div class="cate-tags">
+            <a onclick="goto(&#39;jobs&#39;)">机械工程</a><a onclick="goto(&#39;jobs&#39;)">电气工程</a><a onclick="goto(&#39;jobs&#39;)">汽车工程</a><a onclick="goto(&#39;jobs&#39;)">质量管控</a>
+            <a onclick="goto(&#39;jobs&#39;)">工艺工程</a><a onclick="goto(&#39;jobs&#39;)">智能制造</a><a onclick="goto(&#39;jobs&#39;)">生产管理</a><a onclick="goto(&#39;jobs&#39;)">物流采购</a>
+          </div>
+        </div>
+        <div class="cate-row">
+          <div class="cate-name">教育文化</div>
+          <div class="cate-tags">
+            <a onclick="goto(&#39;jobs&#39;)">高校辅导员</a><a onclick="goto(&#39;jobs&#39;)">中小学教师</a><a onclick="goto(&#39;jobs&#39;)">教培行业</a><a onclick="goto(&#39;jobs&#39;)">出版编辑</a>
+            <a onclick="goto(&#39;jobs&#39;)">媒体记者</a><a onclick="goto(&#39;jobs&#39;)">文案策划</a><a onclick="goto(&#39;jobs&#39;)">翻译</a>
+          </div>
+        </div>
+        <div class="cate-row">
+          <div class="cate-name">医疗医药</div>
+          <div class="cate-tags">
+            <a onclick="goto(&#39;jobs&#39;)">医院校招</a><a onclick="goto(&#39;jobs&#39;)">药企校招</a><a onclick="goto(&#39;jobs&#39;)">医药代表</a><a onclick="goto(&#39;jobs&#39;)">临床研究</a>
+            <a onclick="goto(&#39;jobs&#39;)">护理</a><a onclick="goto(&#39;jobs&#39;)">检验</a><a onclick="goto(&#39;jobs&#39;)">医疗器械</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-card">
+      <div class="job-tabs">
+        <div class="job-tab active">为你推荐</div>
+        <div class="job-tab">最新校招</div>
+        <div class="job-tab">大厂内推</div>
+        <div class="job-tab">国企央企</div>
+        <div class="job-tab">应届实习</div>
+      </div>
+
+      <div class="job-grid">
+        <div class="job-card" onclick="alert(&#39;登录后查看完整岗位详情&#39;)">
+          <div class="job-top">
+            <div><span class="job-tier-badge tier-985">985/211</span><span class="job-title">2026 校招 · 算法工程师</span></div>
+            <span class="job-salary">25-40K</span>
+          </div>
+          <div class="job-meta"><span>📍 北京 · 海淀</span><span>本科及以上</span><span>2026 应届</span></div>
+          <div class="job-tags"><span class="job-tag">机器学习</span><span class="job-tag">Python</span><span class="job-tag">大厂</span></div>
+          <div class="job-company"><div class="company-logo">字</div><div class="company-info"><div class="company-name">字节跳动</div><div class="company-tag">互联网 · 已上市 · 10000人以上</div></div></div>
+        </div>
+        <div class="job-card" onclick="alert(&#39;登录后查看完整岗位详情&#39;)">
+          <div class="job-top">
+            <div><span class="job-tier-badge tier-benke">本科</span><span class="job-title">财务管理培训生</span></div>
+            <span class="job-salary">8-12K</span>
+          </div>
+          <div class="job-meta"><span>📍 上海 · 浦东</span><span>本科及以上</span><span>2026 应届</span></div>
+          <div class="job-tags"><span class="job-tag">六险一金</span><span class="job-tag">国企</span><span class="job-tag">解决户口</span></div>
+          <div class="job-company"><div class="company-logo c2">中</div><div class="company-info"><div class="company-name">中国烟草上海公司</div><div class="company-tag">国企 · 5000-10000人</div></div></div>
+        </div>
+        <div class="job-card" onclick="alert(&#39;登录后查看完整岗位详情&#39;)">
+          <div class="job-top">
+            <div><span class="job-tier-badge tier-zhuanke">专科</span><span class="job-title">智能制造技师 · 急聘</span></div>
+            <span class="job-salary">7-10K</span>
+          </div>
+          <div class="job-meta"><span>📍 苏州 · 工业园</span><span>专科可</span><span>2026 应届</span></div>
+          <div class="job-tags"><span class="job-tag">包吃住</span><span class="job-tag">五险一金</span><span class="job-tag">技能补贴</span></div>
+          <div class="job-company"><div class="company-logo c3">海</div><div class="company-info"><div class="company-name">海尔智家</div><div class="company-tag">制造业 · 已上市</div></div></div>
+        </div>
+        <div class="job-card" onclick="alert(&#39;登录后查看完整岗位详情&#39;)">
+          <div class="job-top">
+            <div><span class="job-tier-badge tier-985">985/211</span><span class="job-title">2026 选调生定向招录</span></div>
+            <span class="job-salary">公务员</span>
+          </div>
+          <div class="job-meta"><span>📍 浙江全省</span><span>985/211 应届</span><span>11.05 截止</span></div>
+          <div class="job-tags"><span class="job-tag">定向选调</span><span class="job-tag">中央部委</span><span class="job-tag">优秀毕业生</span></div>
+          <div class="job-company"><div class="company-logo c5">浙</div><div class="company-info"><div class="company-name">浙江省委组织部</div><div class="company-tag">政府机关</div></div></div>
+        </div>
+        <div class="job-card" onclick="alert(&#39;登录后查看完整岗位详情&#39;)">
+          <div class="job-top">
+            <div><span class="job-tier-badge tier-benke">本科</span><span class="job-title">客户经理 · 校招</span></div>
+            <span class="job-salary">6-10K · 14薪</span>
+          </div>
+          <div class="job-meta"><span>📍 杭州 · 西湖</span><span>本科及以上</span><span>专业不限</span></div>
+          <div class="job-tags"><span class="job-tag">五大行</span><span class="job-tag">解决户口</span><span class="job-tag">福利好</span></div>
+          <div class="job-company"><div class="company-logo c4">招</div><div class="company-info"><div class="company-name">招商银行 · 杭州分行</div><div class="company-tag">银行 · 已上市</div></div></div>
+        </div>
+        <div class="job-card" onclick="alert(&#39;登录后查看完整岗位详情&#39;)">
+          <div class="job-top">
+            <div><span class="job-tier-badge tier-zhuanke">专科</span><span class="job-title">护理岗 · 校招直签</span></div>
+            <span class="job-salary">6-9K</span>
+          </div>
+          <div class="job-meta"><span>📍 成都 · 锦江</span><span>专科及以上</span><span>护理专业</span></div>
+          <div class="job-tags"><span class="job-tag">事业编</span><span class="job-tag">三甲医院</span><span class="job-tag">提供宿舍</span></div>
+          <div class="job-company"><div class="company-logo c6">华</div><div class="company-info"><div class="company-name">华西医院</div><div class="company-tag">医疗 · 公立三甲</div></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-card">
+      <div class="section-head"><div class="section-title">2026 校招优质企业</div><a class="section-link">查看更多 →</a></div>
+      <div class="company-grid">
+        <div class="company-item"><div class="company-logo">字</div><div class="company-item-name">字节跳动</div><div class="company-item-jobs">238 个岗位</div></div>
+        <div class="company-item"><div class="company-logo c2">中</div><div class="company-item-name">中国烟草</div><div class="company-item-jobs">156 个岗位</div></div>
+        <div class="company-item"><div class="company-logo c3">华</div><div class="company-item-name">华为</div><div class="company-item-jobs">421 个岗位</div></div>
+        <div class="company-item"><div class="company-logo c4">招</div><div class="company-item-name">招商银行</div><div class="company-item-jobs">189 个岗位</div></div>
+        <div class="company-item"><div class="company-logo c5">国</div><div class="company-item-name">国家电网</div><div class="company-item-jobs">312 个岗位</div></div>
+        <div class="company-item"><div class="company-logo c6">腾</div><div class="company-item-name">腾讯</div><div class="company-item-jobs">276 个岗位</div></div>
+      </div>
+    </div>
+
+    <div class="section-card">
+      <div class="section-head"><div class="section-title">就业资讯 &amp; 政策</div><a class="section-link">更多资讯 →</a></div>
+      <div class="news-grid">
+        <div class="news-col">
+          <h4>🔥 求职热点</h4>
+          <ul>
+            <li><span><span class="num">1</span>2026 应届生秋招延长至 12 月，多家大厂...</span><span class="date">2 小时前</span></li>
+            <li><span><span class="num">2</span>国考报名首日突破百万，热门岗位竞争比...</span><span class="date">今天</span></li>
+            <li><span><span class="num">3</span>多省发布人才引进新政，应届硕士最高补贴...</span><span class="date">今天</span></li>
+            <li><span><span class="num">4</span>互联网大厂校招启动，算法岗薪资同比涨...</span><span class="date">昨天</span></li>
+            <li><span><span class="num">5</span>选调生考试时间公布，11 月 5 日截止</span><span class="date">2 天前</span></li>
+          </ul>
+        </div>
+        <div class="news-col">
+          <h4>📚 备考 &amp; 心理</h4>
+          <ul>
+            <li><span><span class="num">1</span>26 考研政治冲刺攻略：四阶段刷题法</span><span class="date">3 小时前</span></li>
+            <li><span><span class="num">2</span>面试焦虑怎么破？心理学博士这样建议</span><span class="date">今天</span></li>
+            <li><span><span class="num">3</span>MBTI 16 型人格最适配的职业清单</span><span class="date">今天</span></li>
+            <li><span><span class="num">4</span>三战考研失败后我学会的 5 件事</span><span class="date">昨天</span></li>
+            <li><span><span class="num">5</span>应届生入职第一年如何告别迷茫期</span><span class="date">3 天前</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sidebar">
+    <div class="user-card">
+      <div class="user-greeting">嗨，同学 👋</div>
+      <div class="user-tier">📚 你的身份：普通本科 · 大四</div>
+      <div class="user-stats">
+        <div class="user-stat"><div class="user-stat-num">12</div><div class="user-stat-lbl">已投递</div></div>
+        <div class="user-stat"><div class="user-stat-num">3</div><div class="user-stat-lbl">面试中</div></div>
+        <div class="user-stat"><div class="user-stat-num">86</div><div class="user-stat-lbl">简历分</div></div>
+      </div>
+    </div>
+
+    <div class="mind-card">
+      <div class="mind-head"><div class="mind-dot"></div><div class="mind-title">心理护航 · 状态监测</div></div>
+      <div class="mind-status">当前心理状态：<strong>良好 ✓</strong></div>
+      <div class="mind-bar"><div class="mind-bar-fill"></div></div>
+      <div class="mind-text">最近一次测评：3 天前 · 焦虑指数低<br>近 7 天平均情绪：稳定向好 ↗</div>
+      <button class="mind-btn" onclick="goto(&#39;mind&#39;)">参与本周测评 →</button>
+    </div>
+
+    <div class="exam-card">
+      <div class="section-title" style="font-size:14px;margin-bottom:14px;">⏰ 备考倒计时</div>
+      <div class="exam-tabs"><button class="active">考研</button><button>国考</button><button>省考</button></div>
+      <div class="exam-countdown"><div class="exam-days">183</div><div class="exam-label">天后 2026 考研初试</div></div>
+      <div class="exam-list">
+        <a onclick="goto(&#39;kaoyan&#39;)"><span>26 考研英语真题汇编</span><span class="hot">免费</span></a>
+        <a onclick="goto(&#39;kaoyan&#39;)"><span>政治冲刺背诵手册</span><span>📥 12.6w</span></a>
+        <a onclick="goto(&#39;kaoyan&#39;)"><span>双非考研择校指南</span><span>NEW</span></a>
+        <a onclick="goto(&#39;kaoyan&#39;)"><span>复试英语口语模板</span><span>📥 8.3w</span></a>
+        <a onclick="goto(&#39;kaoyan&#39;)"><span>研友打卡自习室</span><span class="hot">在线</span></a>
+      </div>
+    </div>
+
+    <div class="test-card">
+      <div class="section-title" style="font-size:14px;margin-bottom:14px;">🎯 职业测评 · 限免</div>
+      <div class="test-item" onclick="goto(&#39;test&#39;)"><div class="test-icon t1">MB</div><div class="test-info"><div class="test-name">MBTI 16 型人格</div><div class="test-meta">5 分钟 · 已 32.8w 人测过</div></div><span class="test-go">免费</span></div>
+      <div class="test-item" onclick="goto(&#39;test&#39;)"><div class="test-icon t2">HL</div><div class="test-info"><div class="test-name">霍兰德职业兴趣</div><div class="test-meta">8 分钟 · 已 18.2w 人测过</div></div><span class="test-go">免费</span></div>
+      <div class="test-item" onclick="goto(&#39;test&#39;)"><div class="test-icon t3">锚</div><div class="test-info"><div class="test-name">职业锚自我评估</div><div class="test-meta">10 分钟 · 已 9.7w 人测过</div></div><span class="test-go">免费</span></div>
+    </div>
+
+    <div class="section-card" style="background:linear-gradient(135deg,#fff7e8,#ffe9c8);border:1px solid #ff7a45;">
+      <div style="font-size:14px;font-weight:700;color:#1a2942;margin-bottom:8px;">📄 简历智能诊断</div>
+      <div style="font-size:12px;color:#666;margin-bottom:12px;line-height:1.6;">AI 一键诊断你的简历，对标目标岗位，挖出 30+ 个改进点</div>
+      <button style="background:#ff7a45;color:#fff;width:100%;padding:10px;border-radius:6px;font-size:13px;font-weight:500;" onclick="goto(&#39;course&#39;)">立即诊断 (已 56w 人使用) →</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- ==================== 分层求职页 ==================== -->
+<div class="page" id="page-jobs">
+
+<section class="page-banner">
+  <div class="banner-inner">
+    <div class="banner-left">
+      <h1>分层求职 · 为你的学历匹配岗位</h1>
+      <p>国内首创"学历分层智能匹配"——专科、本科、985/211 三档差异化推送，告别"门槛错配"的求职困境</p>
+      <div class="banner-stats">
+        <div class="banner-stat"><div class="banner-stat-num">12.6w</div><div class="banner-stat-lbl">实时岗位</div></div>
+        <div class="banner-stat"><div class="banner-stat-num">8,500+</div><div class="banner-stat-lbl">合作企业</div></div>
+        <div class="banner-stat"><div class="banner-stat-num">94.3%</div><div class="banner-stat-lbl">匹配准确率</div></div>
+      </div>
+    </div>
+    <button class="banner-cta">🎯 开始匹配岗位</button>
+  </div>
+</section>
+
+<div class="main full">
+
+  <div class="tier-intro">
+    <div class="tier-intro-card">
+      <div class="tier-intro-num">01</div>
+      <div class="tier-intro-title">专科生专属区</div>
+      <div class="tier-intro-share">毕业生占比 ≈ 38% · 已入驻 28,341 个岗位</div>
+      <div class="tier-intro-feature">高薪实操岗 · 无学历隐性歧视</div>
+      <div class="tier-intro-feature">国企基层岗位优先推送</div>
+      <div class="tier-intro-feature">专升本通道 + 技能证书指南</div>
+      <div class="tier-intro-feature">零基础简历模板 + 实操面试话术</div>
+    </div>
+    <div class="tier-intro-card t2">
+      <div class="tier-intro-num">02</div>
+      <div class="tier-intro-title">普通本科专属区</div>
+      <div class="tier-intro-share">毕业生占比 ≈ 47% · 已入驻 56,728 个岗位</div>
+      <div class="tier-intro-feature">中小企业职能岗 · 技术岗 · 文职岗</div>
+      <div class="tier-intro-feature">城市人才引进政策聚合</div>
+      <div class="tier-intro-feature">双非考研院校匹配</div>
+      <div class="tier-intro-feature">通用简历优化 + 群面单面培训</div>
+    </div>
+    <div class="tier-intro-card t3">
+      <div class="tier-intro-num">03</div>
+      <div class="tier-intro-title">985 / 211 专属区</div>
+      <div class="tier-intro-share">毕业生占比 ≈ 15% · 已入驻 41,257 个岗位</div>
+      <div class="tier-intro-feature">互联网大厂校招 · 央企管培生</div>
+      <div class="tier-intro-feature">定向选调生 + 海外留学衔接</div>
+      <div class="tier-intro-feature">名校简历精修 + 大厂面试真题</div>
+      <div class="tier-intro-feature">校友内推资源 + 高端职业规划</div>
+    </div>
+  </div>
+
+  <div class="filter-card">
+    <div class="filter-row">
+      <div class="filter-label">学历层次</div>
+      <div class="filter-options">
+        <button>不限</button><button class="orange active">普通本科</button><button>专科</button><button>985/211</button><button>研究生</button>
+      </div>
+    </div>
+    <div class="filter-row">
+      <div class="filter-label">岗位类型</div>
+      <div class="filter-options">
+        <button class="active">不限</button><button>校园招聘</button><button>实习</button><button>校园直签</button><button>管培生</button><button>定向培养</button>
+      </div>
+    </div>
+    <div class="filter-row">
+      <div class="filter-label">薪资范围</div>
+      <div class="filter-options">
+        <button class="active">不限</button><button>5k 以下</button><button>5-10k</button><button>10-15k</button><button>15-25k</button><button>25k 以上</button>
+      </div>
+    </div>
+    <div class="filter-row">
+      <div class="filter-label">工作城市</div>
+      <div class="filter-options">
+        <button class="active">不限</button><button>北京</button><button>上海</button><button>深圳</button><button>广州</button><button>杭州</button><button>成都</button><button>南京</button><button>武汉</button>
+      </div>
+      <a class="filter-more">更多 ▾</a>
+    </div>
+    <div class="filter-row">
+      <div class="filter-label">行业领域</div>
+      <div class="filter-options">
+        <button class="active">不限</button><button>互联网</button><button>金融</button><button>国企央企</button><button>制造业</button><button>教育</button><button>医疗</button><button>政府机关</button>
+      </div>
+      <a class="filter-more">更多 ▾</a>
+    </div>
+  </div>
+
+  <div class="section-card">
+    <div class="section-head">
+      <div class="section-title">为你筛选 · 26,847 个适配岗位</div>
+      <div style="display:flex;gap:16px;font-size:13px;color:#666;">
+        <span style="cursor:pointer;color:#2750e8;font-weight:500;">默认排序</span>
+        <span style="cursor:pointer;">最新发布</span>
+        <span style="cursor:pointer;">薪资从高到低</span>
+        <span style="cursor:pointer;">匹配度</span>
+      </div>
+    </div>
+    <div class="job-grid">
+      <div class="job-card"><div class="job-top"><div><span class="job-tier-badge tier-benke">本科</span><span class="job-title">产品运营 · 校招</span></div><span class="job-salary">8-13K</span></div><div class="job-meta"><span>📍 深圳 · 南山</span><span>本科</span><span>2026 应届</span></div><div class="job-tags"><span class="job-tag">独角兽</span><span class="job-tag">期权</span><span class="job-tag">弹性工作</span></div><div class="job-company"><div class="company-logo c3">滴</div><div class="company-info"><div class="company-name">滴滴出行</div><div class="company-tag">互联网 · 已上市</div></div></div></div>
+      <div class="job-card"><div class="job-top"><div><span class="job-tier-badge tier-benke">本科</span><span class="job-title">市场营销专员</span></div><span class="job-salary">7-11K</span></div><div class="job-meta"><span>📍 杭州 · 余杭</span><span>本科</span><span>专业不限</span></div><div class="job-tags"><span class="job-tag">大厂</span><span class="job-tag">六险一金</span><span class="job-tag">免费三餐</span></div><div class="job-company"><div class="company-logo">阿</div><div class="company-info"><div class="company-name">阿里巴巴</div><div class="company-tag">互联网 · 10000人以上</div></div></div></div>
+      <div class="job-card"><div class="job-top"><div><span class="job-tier-badge tier-benke">本科</span><span class="job-title">人力资源管培生</span></div><span class="job-salary">6-9K · 13薪</span></div><div class="job-meta"><span>📍 上海 · 静安</span><span>本科</span><span>人力专业</span></div><div class="job-tags"><span class="job-tag">国企</span><span class="job-tag">户口指标</span><span class="job-tag">8小时</span></div><div class="job-company"><div class="company-logo c5">国</div><div class="company-info"><div class="company-name">国家电网上海公司</div><div class="company-tag">国企 · 央企</div></div></div></div>
+      <div class="job-card"><div class="job-top"><div><span class="job-tier-badge tier-benke">本科</span><span class="job-title">行政管理校招</span></div><span class="job-salary">5-8K</span></div><div class="job-meta"><span>📍 北京 · 朝阳</span><span>本科</span><span>专业不限</span></div><div class="job-tags"><span class="job-tag">外企</span><span class="job-tag">双休</span><span class="job-tag">福利好</span></div><div class="job-company"><div class="company-logo c4">联</div><div class="company-info"><div class="company-name">联合利华</div><div class="company-tag">快消 · 世界500强</div></div></div></div>
+      <div class="job-card"><div class="job-top"><div><span class="job-tier-badge tier-benke">本科</span><span class="job-title">财务分析师 · 校招</span></div><span class="job-salary">9-14K</span></div><div class="job-meta"><span>📍 上海 · 浦东</span><span>本科</span><span>财经类</span></div><div class="job-tags"><span class="job-tag">四大</span><span class="job-tag">国际化</span><span class="job-tag">培训完善</span></div><div class="job-company"><div class="company-logo c6">普</div><div class="company-info"><div class="company-name">普华永道</div><div class="company-tag">咨询 · 国际四大</div></div></div></div>
+      <div class="job-card"><div class="job-top"><div><span class="job-tier-badge tier-benke">本科</span><span class="job-title">软件测试工程师</span></div><span class="job-salary">8-12K</span></div><div class="job-meta"><span>📍 南京 · 江宁</span><span>本科</span><span>计算机相关</span></div><div class="job-tags"><span class="job-tag">技术岗</span><span class="job-tag">五险一金</span><span class="job-tag">提供住宿</span></div><div class="job-company"><div class="company-logo">中</div><div class="company-info"><div class="company-name">中兴通讯</div><div class="company-tag">通信 · 已上市</div></div></div></div>
+    </div>
+  </div>
+
+</div>
+</div>
+
+<!-- ==================== 考研专区 ==================== -->
+<div class="page" id="page-kaoyan">
+
+<section class="page-banner">
+  <div class="banner-inner">
+    <div class="banner-left">
+      <h1>📚 考研专区 · 上岸全流程陪跑</h1>
+      <p>从择校到复试，从真题到调剂，一个 APP 搞定 26 考研全部需求</p>
+      <div class="banner-stats">
+        <div class="banner-stat"><div class="banner-stat-num">1,283</div><div class="banner-stat-lbl">院校数据</div></div>
+        <div class="banner-stat"><div class="banner-stat-num">12,000+</div><div class="banner-stat-lbl">真题资源</div></div>
+        <div class="banner-stat"><div class="banner-stat-num">68w</div><div class="banner-stat-lbl">研友在线</div></div>
+      </div>
+    </div>
+    <button class="banner-cta">📖 进入备考自习室</button>
+  </div>
+</section>
+
+<div class="main full">
+
+  <div class="section-card" style="background:#fff;">
+    <div class="exam-hero">
+      <div class="exam-hero-item kao">
+        <div class="exam-hero-days">183</div>
+        <div class="exam-hero-label">天后 26 考研初试</div>
+        <div class="exam-hero-date">2026 年 12 月 21-23 日</div>
+      </div>
+      <div class="exam-hero-item guo">
+        <div class="exam-hero-days">42</div>
+        <div class="exam-hero-label">天后 26 国考笔试</div>
+        <div class="exam-hero-date">2025 年 11 月 30 日</div>
+      </div>
+      <div class="exam-hero-item sheng">
+        <div class="exam-hero-days">112</div>
+        <div class="exam-hero-label">天后 26 省考笔试</div>
+        <div class="exam-hero-date">2026 年 3 月 中旬</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-card">
+    <div class="section-head"><div class="section-title">考研全流程服务</div></div>
+    <div class="resource-grid">
+      <div class="resource-card"><div class="resource-icon">校</div><div class="resource-title">智能择校</div><div class="resource-desc">根据本科背景智能推荐目标院校</div></div>
+      <div class="resource-card"><div class="resource-icon">题</div><div class="resource-title">真题题库</div><div class="resource-desc">公共课 + 专业课近 10 年真题</div></div>
+      <div class="resource-card"><div class="resource-icon">课</div><div class="resource-title">网课中心</div><div class="resource-desc">名师网课 · 9.9 起体验课</div></div>
+      <div class="resource-card"><div class="resource-icon">调</div><div class="resource-title">调剂信息</div><div class="resource-desc">实时调剂信息 + 导师联系模板</div></div>
+    </div>
+  </div>
+
+  <div class="section-card">
+    <div class="section-head"><div class="section-title">热门考研院校</div><a class="section-link">查看全部院校 →</a></div>
+    <div class="cate-rows">
+      <div class="cate-row"><div class="cate-name">综合 985</div><div class="cate-tags"><a class="hot">北京大学</a><a class="hot">清华大学</a><a>复旦大学</a><a>上海交大</a><a>浙江大学</a><a>中国人民大学</a><a>南京大学</a><a>武汉大学</a><a>中山大学</a></div></div>
+      <div class="cate-row"><div class="cate-name">理工 985</div><div class="cate-tags"><a class="hot">哈工大</a><a>中科大</a><a>华中科大</a><a>同济大学</a><a>北航</a><a>北理</a><a>天大</a><a>大工</a><a>西安交大</a></div></div>
+      <div class="cate-row"><div class="cate-name">财经类</div><div class="cate-tags"><a class="hot">中央财大</a><a class="hot">上财</a><a>对外经贸</a><a>西南财大</a><a>中南财大</a><a>东北财大</a></div></div>
+      <div class="cate-row"><div class="cate-name">师范类</div><div class="cate-tags"><a class="hot">北师大</a><a class="hot">华东师大</a><a>华中师大</a><a>南京师大</a><a>东北师大</a><a>陕西师大</a></div></div>
+      <div class="cate-row"><div class="cate-name">医学类</div><div class="cate-tags"><a>协和医学院</a><a>北医</a><a>上海医学院</a><a>华西医学院</a><a>同济医学院</a></div></div>
+    </div>
+  </div>
+
+  <div class="section-card">
+    <div class="section-head"><div class="section-title">26 考研精品课程</div><a class="section-link" onclick="goto(&#39;course&#39;)">全部课程 →</a></div>
+    <div class="course-grid">
+      <div class="course-card"><div class="course-cover">英语</div><div class="course-info"><div class="course-name">26 考研英语全程班 (基础+强化+冲刺)</div><div class="course-meta"><span class="course-price">¥ 599</span><span class="course-students">3.2w 报名</span></div></div></div>
+      <div class="course-card"><div class="course-cover orange">政治</div><div class="course-info"><div class="course-name">26 考研政治冲刺班 (含肖四肖八)</div><div class="course-meta"><span class="course-price">¥ 399</span><span class="course-students">5.8w 报名</span></div></div></div>
+      <div class="course-card"><div class="course-cover green">数学</div><div class="course-info"><div class="course-name">26 考研数学三全程 (含真题精讲)</div><div class="course-meta"><span class="course-price">¥ 899</span><span class="course-students">2.1w 报名</span></div></div></div>
+      <div class="course-card"><div class="course-cover purple">复试</div><div class="course-info"><div class="course-name">复试英语口语 + 综合面试模拟</div><div class="course-meta"><span class="course-price">¥ 299</span><span class="course-students">1.6w 报名</span></div></div></div>
+    </div>
+  </div>
+
+  <div class="section-card">
+    <div class="section-head"><div class="section-title">研友自习室 · 在线 12,847 人</div><a class="section-link">进入自习室 →</a></div>
+    <div class="cate-rows">
+      <div class="cate-row"><div class="cate-name">📚 番茄打卡</div><div class="cate-tags"><a>今日已学习 4 小时 12 分</a><a>本周累计 28 小时</a><a class="hot">连续打卡 47 天</a></div></div>
+      <div class="cate-row"><div class="cate-name">💪 监督陪学</div><div class="cate-tags"><a class="hot">英语阅读小组</a><a>政治背诵小组</a><a>数学刷题小组</a><a>专业课突击组</a></div></div>
+      <div class="cate-row"><div class="cate-name">🏆 上岸经验</div><div class="cate-tags"><a class="hot">三战北大经验贴</a><a>双非逆袭 985</a><a>跨考保姆级教程</a><a>调剂上岸记</a></div></div>
+    </div>
+  </div>
+
+</div>
+</div>
+
+<!-- ==================== 考公考编 ==================== -->
+<div class="page" id="page-kaogong">
+
+<section class="page-banner gold">
+  <div class="banner-inner">
+    <div class="banner-left">
+      <h1>🏛️ 考公考编 · 上岸直通车</h1>
+      <p>国考 / 省考 / 选调 / 事业单位 / 教师编 / 三支一扶，一站直达上岸路</p>
+      <div class="banner-stats">
+        <div class="banner-stat"><div class="banner-stat-num">5,672</div><div class="banner-stat-lbl">岗位库</div></div>
+        <div class="banner-stat"><div class="banner-stat-num">20w+</div><div class="banner-stat-lbl">题库</div></div>
+        <div class="banner-stat"><div class="banner-stat-num">31</div><div class="banner-stat-lbl">省份覆盖</div></div>
+      </div>
+    </div>
+    <button class="banner-cta">🎯 智能选岗</button>
+  </div>
+</section>
+
+<div class="main full">
+
+  <div class="section-card">
+    <div class="section-head"><div class="section-title">考公考编 · 六大方向</div></div>
+    <div class="resource-grid">
+      <div class="resource-card"><div class="resource-icon">国</div><div class="resource-title">国家公务员</div><div class="resource-desc">国考岗位智能筛选 + 报名</div></div>
+      <div class="resource-card"><div class="resource-icon">省</div><div class="resource-title">省级公务员</div><div class="resource-desc">31 省省考全覆盖</div></div>
+      <div class="resource-card"><div class="resource-icon">选</div><div class="resource-title">选调生</div><div class="resource-desc">中央 + 定向 + 普通选调</div></div>
+      <div class="resource-card"><div class="resource-icon">事</div><div class="resource-title">事业单位</div><div class="resource-desc">教育 / 医疗 / 综合三类</div></div>
+    </div>
+    <div class="resource-grid" style="margin-top:16px;">
+      <div class="resource-card"><div class="resource-icon">教</div><div class="resource-title">教师编</div><div class="resource-desc">中小学 + 幼儿园教师编制</div></div>
+      <div class="resource-card"><div class="resource-icon">支</div><div class="resource-title">三支一扶</div><div class="resource-desc">基层服务 + 公考加分</div></div>
+      <div class="resource-card"><div class="resource-icon">警</div><div class="resource-title">公安特警</div><div class="resource-desc">人民警察统考</div></div>
+      <div class="resource-card"><div class="resource-icon">税</div><div class="resource-title">税务海关</div><div class="resource-desc">税务局 / 海关定向</div></div>
+    </div>
+  </div>
+
+  <div class="filter-card">
+    <div class="filter-row">
+      <div class="filter-label">考试类型</div>
+      <div class="filter-options"><button class="orange active">国考</button><button>省考</button><button>选调生</button><button>事业单位</button><button>教师编</button></div>
+    </div>
+    <div class="filter-row">
+      <div class="filter-label">学历要求</div>
+      <div class="filter-options"><button class="active">不限</button><button>专科</button><button>本科</button><button>硕士</button><button>博士</button></div>
+    </div>
+    <div class="filter-row">
+      <div class="filter-label">报考地区</div>
+      <div class="filter-options"><button class="active">不限</button><button>北京</button><button>上海</button><button>广东</button><button>浙江</button><button>江苏</button><button>四川</button><button>河南</button></div>
+      <a class="filter-more">更多 ▾</a>
+    </div>
+    <div class="filter-row">
+      <div class="filter-label">岗位条件</div>
+      <div class="filter-options"><button class="active">不限</button><button>不限专业</button><button>应届可报</button><button>无基层经验</button><button>党员优先</button></div>
+    </div>
+  </div>
+
+  <div class="section-card">
+    <div class="section-head"><div class="section-title">2026 热门岗位 · 报名进行中</div><a class="section-link">查看全部 →</a></div>
+    <div class="job-grid">
+      <div class="job-card"><div class="job-top"><div><span class="job-tier-badge tier-benke">本科</span><span class="job-title">国家税务总局 · 综合管理</span></div><span class="job-salary">公务员</span></div><div class="job-meta"><span>📍 全国可选</span><span>本科</span><span>11.10 截止</span></div><div class="job-tags"><span class="job-tag">国考</span><span class="job-tag">招录 1,243 人</span><span class="job-tag">竞争比 1:42</span></div><div class="job-company"><div class="company-logo c5">税</div><div class="company-info"><div class="company-name">国家税务总局</div><div class="company-tag">中央国家行政机关</div></div></div></div>
+      <div class="job-card"><div class="job-top"><div><span class="job-tier-badge tier-benke">本科</span><span class="job-title">海关一级行政执法员</span></div><span class="job-salary">公务员</span></div><div class="job-meta"><span>📍 沿海口岸</span><span>本科</span><span>11.10 截止</span></div><div class="job-tags"><span class="job-tag">国考</span><span class="job-tag">体能测试</span><span class="job-tag">招录 728 人</span></div><div class="job-company"><div class="company-logo">海</div><div class="company-info"><div class="company-name">中华人民共和国海关</div><div class="company-tag">海关总署</div></div></div></div>
+      <div class="job-card"><div class="job-top"><div><span class="job-tier-badge tier-985">985/211</span><span class="job-title">浙江省选调生 · 名校优生</span></div><span class="job-salary">公务员</span></div><div class="job-meta"><span>📍 浙江全省</span><span>本科及以上</span><span>11.05 截止</span></div><div class="job-tags"><span class="job-tag">定向选调</span><span class="job-tag">中央部委派出</span><span class="job-tag">优秀毕业生</span></div><div class="job-company"><div class="company-logo c5">浙</div><div class="company-info"><div class="company-name">浙江省委组织部</div><div class="company-tag">政府机关</div></div></div></div>
+      <div class="job-card"><div class="job-top"><div><span class="job-tier-badge tier-benke">本科</span><span class="job-title">中小学教师编制 · 数学</span></div><span class="job-salary">事业编</span></div><div class="job-meta"><span>📍 苏州 · 工业园</span><span>本科</span><span>师范专业</span></div><div class="job-tags"><span class="job-tag">教师编</span><span class="job-tag">寒暑假</span><span class="job-tag">解决户口</span></div><div class="job-company"><div class="company-logo c4">苏</div><div class="company-info"><div class="company-name">苏州工业园区教育局</div><div class="company-tag">事业单位</div></div></div></div>
+    </div>
+  </div>
+
+  <div class="section-card">
+    <div class="section-head"><div class="section-title">公考精品课程</div><a class="section-link" onclick="goto(&#39;course&#39;)">全部课程 →</a></div>
+    <div class="course-grid">
+      <div class="course-card"><div class="course-cover orange">行测</div><div class="course-info"><div class="course-name">26 国考行测系统课 (含 10 年真题)</div><div class="course-meta"><span class="course-price">¥ 399</span><span class="course-students">8.6w 报名</span></div></div></div>
+      <div class="course-card"><div class="course-cover">申论</div><div class="course-info"><div class="course-name">26 国考申论写作进阶 (押题班)</div><div class="course-meta"><span class="course-price">¥ 299</span><span class="course-students">6.2w 报名</span></div></div></div>
+      <div class="course-card"><div class="course-cover purple">面试</div><div class="course-info"><div class="course-name">公考结构化面试一对一辅导</div><div class="course-meta"><span class="course-price">¥ 1,299</span><span class="course-students">1.2w 报名</span></div></div></div>
+      <div class="course-card"><div class="course-cover gold">选调</div><div class="course-info"><div class="course-name">选调生面试 + 综合素质冲刺</div><div class="course-meta"><span class="course-price">¥ 799</span><span class="course-students">8,432 报名</span></div></div></div>
+    </div>
+  </div>
+
+</div>
+</div>
+
+<!-- ==================== 职业测评 ==================== -->
+<div class="page" id="page-test">
+
+<section class="page-banner purple">
+  <div class="banner-inner">
+    <div class="banner-left">
+      <h1>🎯 职业测评 · 认识真正的自己</h1>
+      <p>三大权威测评工具，与岗位库、考研考公方向、课程深度联动，让"测了就忘"成为历史</p>
+      <div class="banner-stats">
+        <div class="banner-stat"><div class="banner-stat-num">60.7w</div><div class="banner-stat-lbl">已测人数</div></div>
+        <div class="banner-stat"><div class="banner-stat-num">94.2%</div><div class="banner-stat-lbl">用户认可度</div></div>
+        <div class="banner-stat"><div class="banner-stat-num">3</div><div class="banner-stat-lbl">核心测评</div></div>
+      </div>
+    </div>
+    <button class="banner-cta">🚀 开始免费测评</button>
+  </div>
+</section>
+
+<div class="main full">
+
+  <div class="test-hero-grid">
+    <div class="test-hero-card mbti">
+      <div class="test-hero-name">MBTI 人格测评</div>
+      <div class="test-hero-full">迈尔斯 - 布里格斯类型指标</div>
+      <div class="test-hero-desc">通过 4 个维度划分 16 种人格类型，了解你的性格倾向，找到与你天然契合的职业方向。</div>
+      <div class="test-hero-info">
+        <div class="test-hero-info-stat"><strong>5</strong> 分钟 · 已 32.8w 测过</div>
+        <button class="test-hero-btn">免费开始</button>
+      </div>
+    </div>
+    <div class="test-hero-card holland">
+      <div class="test-hero-name">霍兰德职业兴趣</div>
+      <div class="test-hero-full">RIASEC 六维度兴趣模型</div>
+      <div class="test-hero-desc">现实 R / 研究 I / 艺术 A / 社会 S / 企业 E / 常规 C，匹配你最契合的职业群。</div>
+      <div class="test-hero-info">
+        <div class="test-hero-info-stat"><strong>8</strong> 分钟 · 已 18.2w 测过</div>
+        <button class="test-hero-btn">免费开始</button>
+      </div>
+    </div>
+    <div class="test-hero-card anchor">
+      <div class="test-hero-name">职业锚自我评估</div>
+      <div class="test-hero-full">Edgar Schein 职业锚理论</div>
+      <div class="test-hero-desc">识别你职业发展中最不愿放弃的核心价值——技术 / 管理 / 自主 / 稳定 / 创业 / 服务 / 挑战 / 生活。</div>
+      <div class="test-hero-info">
+        <div class="test-hero-info-stat"><strong>10</strong> 分钟 · 已 9.7w 测过</div>
+        <button class="test-hero-btn">免费开始</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-card">
+    <div class="section-head"><div class="section-title">MBTI 16 型人格速览</div><a class="section-link">详细人格百科 →</a></div>
+    <div class="mbti-types">
+      <div class="mbti-type"><div class="mbti-code">INTJ</div><div class="mbti-label">建筑师</div></div>
+      <div class="mbti-type"><div class="mbti-code">INTP</div><div class="mbti-label">逻辑学家</div></div>
+      <div class="mbti-type"><div class="mbti-code">ENTJ</div><div class="mbti-label">指挥官</div></div>
+      <div class="mbti-type"><div class="mbti-code">ENTP</div><div class="mbti-label">辩论家</div></div>
+      <div class="mbti-type"><div class="mbti-code">INFJ</div><div class="mbti-label">提倡者</div></div>
+      <div class="mbti-type"><div class="mbti-code">INFP</div><div class="mbti-label">调停者</div></div>
+      <div class="mbti-type"><div class="mbti-code">ENFJ</div><div class="mbti-label">主人公</div></div>
+      <div class="mbti-type"><div class="mbti-code">ENFP</div><div class="mbti-label">竞选者</div></div>
+      <div class="mbti-type"><div class="mbti-code">ISTJ</div><div class="mbti-label">物流师</div></div>
+      <div class="mbti-type"><div class="mbti-code">ISFJ</div><div class="mbti-label">守卫者</div></div>
+      <div class="mbti-type"><div class="mbti-code">ESTJ</div><div class="mbti-label">总经理</div></div>
+      <div class="mbti-type"><div class="mbti-code">ESFJ</div><div class="mbti-label">执政官</div></div>
+      <div class="mbti-type"><div class="mbti-code">ISTP</div><div class="mbti-label">鉴赏家</div></div>
+      <div class="mbti-type"><div class="mbti-code">ISFP</div><div class="mbti-label">探险家</div></div>
+      <div class="mbti-type"><div class="mbti-code">ESTP</div><div class="mbti-label">企业家</div></div>
+      <div class="mbti-type"><div class="mbti-code">ESFP</div><div class="mbti-label">表演者</div></div>
+    </div>
+  </div>
+
+  <div class="section-card">
+    <div class="section-head"><div class="section-title">测评 × 岗位 × 课程 联动闭环</div></div>
+    <div class="resource-grid">
+      <div class="resource-card"><div class="resource-icon">①</div><div class="resource-title">完成测评</div><div class="resource-desc">5-10 分钟科学测评</div></div>
+      <div class="resource-card"><div class="resource-icon">②</div><div class="resource-title">生成报告</div><div class="resource-desc">详细个人分析报告</div></div>
+      <div class="resource-card"><div class="resource-icon">③</div><div class="resource-title">匹配岗位</div><div class="resource-desc">智能推送适配岗位</div></div>
+      <div class="resource-card"><div class="resource-icon">④</div><div class="resource-title">推荐课程</div><div class="resource-desc">针对性能力提升</div></div>
+    </div>
+  </div>
+
+  <div class="section-card">
+    <div class="section-head"><div class="section-title">更多专业测评</div></div>
+    <div class="scale-grid">
+      <div class="scale-card">
+        <div class="scale-name">大五人格 OCEAN</div>
+        <div class="scale-full">Big Five Personality</div>
+        <div class="scale-desc">基于学术界公认的五大人格因素模型，从开放性、尽责性、外向性、宜人性、神经质五个维度精准刻画人格特征。</div>
+        <div class="scale-meta"><span>15 分钟</span><span><strong>免费</strong></span></div>
+      </div>
+      <div class="scale-card">
+        <div class="scale-name">DISC 行为风格</div>
+        <div class="scale-full">DISC Behavioral Assessment</div>
+        <div class="scale-desc">从支配 D / 影响 I / 稳定 S / 谨慎 C 四个维度分析你的工作行为风格，特别适合团队协作与领导力发展。</div>
+        <div class="scale-meta"><span>10 分钟</span><span><strong>会员免费</strong></span></div>
+      </div>
+      <div class="scale-card">
+        <div class="scale-name">职业价值观测评</div>
+        <div class="scale-full">Career Values Assessment</div>
+        <div class="scale-desc">识别在工作中你最看重的核心价值——薪资、稳定、自由、成就、影响力等，帮你做出更长远的职业选择。</div>
+        <div class="scale-meta"><span>8 分钟</span><span><strong>免费</strong></span></div>
+      </div>
+    </div>
+  </div>
+
+</div>
+</div>
+
+<!-- ==================== 心理护航 ==================== -->
+<div class="page" id="page-mind">
+<div class="mind-page-bg">
+
+<!-- Hero -->
+<section class="mind-hero-v2">
+  <div class="mind-hero-inner">
+    <div class="mind-hero-leaf">🌿</div>
+    <h1 class="mind-hero-title">求职路上，<em>你不是一个人</em><br>在这里，被温柔接住</h1>
+    <p class="mind-hero-sub">紧张、焦虑、迷茫、自我怀疑……这些情绪都很正常。听过来人怎么说，和懂你的人聊聊，让心被治愈。</p>
+    <div class="mind-hero-tags">
+      <span class="mind-hero-tag">🤗 学长学姐答疑</span>
+      <span class="mind-hero-tag">💚 AI 智能陪伴</span>
+      <span class="mind-hero-tag">🌸 持证心理咨询</span>
+      <span class="mind-hero-tag">📚 心理课堂</span>
+    </div>
+    <div class="mind-hero-cta">
+      <button class="mind-cta-primary">💬 立即提问</button>
+      <button class="mind-cta-ghost">🎧 听一段疗愈音频</button>
+    </div>
+  </div>
+</section>
+
+<!-- 心情打卡 -->
+<div class="mood-section">
+  <div class="mood-card">
+    <div class="mood-left">
+      <h3>今天的心情，怎么样？</h3>
+      <p>每天一次心情打卡，让我们陪你慢慢看到自己的情绪轨迹。坚持打卡 7 天，解锁专属心理小礼物 🎁</p>
+      <div class="mood-emojis">
+        <div class="mood-emoji" style="border-color: transparent;"><div class="emoji-face">😊</div>开心</div>
+        <div class="mood-emoji" style="border-color: rgb(0, 212, 163); background: rgb(232, 248, 240);"><div class="emoji-face">😌</div>平静</div>
+        <div class="mood-emoji" style="border-color: transparent;"><div class="emoji-face">😐</div>一般</div>
+        <div class="mood-emoji" style="border-color: transparent; background: rgb(232, 248, 240);"><div class="emoji-face">😔</div>低落</div>
+        <div class="mood-emoji" style="border-color: transparent; background: rgb(232, 248, 240);"><div class="emoji-face">😰</div>焦虑</div>
+        <div class="mood-emoji" style="border-color: transparent;"><div class="emoji-face">😴</div>疲惫</div>
+      </div>
+    </div>
+    <div class="mood-right">
+      <div class="mood-right-tag">🌱 来自伙伴的鼓励</div>
+      <h4>"每一个不曾起舞的日子，都是对生命的辜负。"</h4>
+      <p>来自浙江大学 · 张同学 · 已上岸<br>她在 156 天前，也曾在求职低谷。</p>
+      <div class="mood-right-stats">
+        <span>今日已 <strong>2,847</strong> 人打卡</span>
+        <span>本周收获鼓励 <strong>5.6k</strong></span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 心理服务 4 大入口 -->
+<div class="mind-services">
+  <div class="mind-services-grid">
+    <div class="mind-service-card">
+      <div class="mind-service-icon">💬</div>
+      <div class="mind-service-name">学长学姐答疑</div>
+      <div class="mind-service-desc">真实经历，过来人陪你聊</div>
+    </div>
+    <div class="mind-service-card s2">
+      <div class="mind-service-icon">🤖</div>
+      <div class="mind-service-name">AI 心理陪伴</div>
+      <div class="mind-service-desc">24 小时随时倾诉，从不打烊</div>
+    </div>
+    <div class="mind-service-card s3">
+      <div class="mind-service-icon">👩‍⚕️</div>
+      <div class="mind-service-name">持证咨询师</div>
+      <div class="mind-service-desc">125+ 持证咨询师在线接诊</div>
+    </div>
+    <div class="mind-service-card s4">
+      <div class="mind-service-icon">🎧</div>
+      <div class="mind-service-name">疗愈电台</div>
+      <div class="mind-service-desc">冥想 / 白噪音 / 助眠音频</div>
+    </div>
+  </div>
+</div>
+
+<!-- 学长学姐 Q&A -->
+<div class="qa-section">
+  <div class="qa-section-head">
+    <div>
+      <div class="qa-section-title">学长学姐 <span class="accent">心理 Q&amp;A</span></div>
+      <div class="qa-section-sub">12,847 个真实问题，被认真回答过</div>
+    </div>
+    <div class="qa-tabs">
+      <div class="qa-tab active">全部</div>
+      <div class="qa-tab">面试焦虑</div>
+      <div class="qa-tab">备考压力</div>
+      <div class="qa-tab">择业迷茫</div>
+      <div class="qa-tab">人际关系</div>
+      <div class="qa-tab">自我怀疑</div>
+    </div>
+  </div>
+
+  <div class="qa-grid">
+    <!-- Q1 -->
+    <div class="qa-card">
+      <span class="qa-card-tag qa-tag-mianshi">面试焦虑</span>
+      <div class="qa-question">面试前一晚紧张到失眠，第二天状态崩溃，怎么办？</div>
+      <div class="qa-answer">
+        <div class="qa-answer-text">学姐我之前面试字节也是这样，整夜睡不着第二天大脑空白。后来我学了一招特别管用：面试前一晚 9 点之后停止"想面试"，只做让自己放松的事情。手机调静音放客厅，泡个热水澡，听一段白噪音......</div>
+      </div>
+      <div class="qa-author">
+        <div class="qa-avatar av1">林</div>
+        <div class="qa-author-info">
+          <div class="qa-author-name">林学姐 · 字节算法岗</div>
+          <div class="qa-author-school">浙江大学 · 计算机</div>
+        </div>
+        <div class="qa-stats">
+          <span>👍 1.2k</span>
+          <span>💬 286</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Q2 -->
+    <div class="qa-card">
+      <span class="qa-card-tag qa-tag-kaoyan">备考压力</span>
+      <div class="qa-question">考研复习已经 6 个月了，每天还是怀疑自己考不上，怎么坚持下去？</div>
+      <div class="qa-answer">
+        <div class="qa-answer-text">说实话我考研那年也是这样，特别是十月份模拟题分数低的时候，真的想直接放弃。后来我才发现："考不上"的恐惧 90% 来自对未来的灾难化想象，而不是真实情况。我做了一件事：每天结束前写下三件"今天做到的小事"......</div>
+      </div>
+      <div class="qa-author">
+        <div class="qa-avatar av3">陈</div>
+        <div class="qa-author-info">
+          <div class="qa-author-name">陈学姐 · 北大金融硕士</div>
+          <div class="qa-author-school">双非本科逆袭 985</div>
+        </div>
+        <div class="qa-stats">
+          <span>👍 3.6k</span>
+          <span>💬 542</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Q3 -->
+    <div class="qa-card">
+      <span class="qa-card-tag qa-tag-zeye">择业迷茫</span>
+      <div class="qa-question">父母让我考公，但我想去互联网大厂，每次跟他们沟通都会吵架，心好累</div>
+      <div class="qa-answer">
+        <div class="qa-answer-text">这个问题我太懂了。我之前也是这样，父母希望我回老家事业单位，我想去深圳做产品经理。后来我和父母聊了三次（前两次都吵架），第三次我准备了一份"职业规划报告"，把我的目标、收入预期、未来 5 年规划写清楚......</div>
+      </div>
+      <div class="qa-author">
+        <div class="qa-avatar av2">王</div>
+        <div class="qa-author-info">
+          <div class="qa-author-name">王学长 · 腾讯产品经理</div>
+          <div class="qa-author-school">武汉大学 · 经管</div>
+        </div>
+        <div class="qa-stats">
+          <span>👍 2.8k</span>
+          <span>💬 416</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Q4 -->
+    <div class="qa-card">
+      <span class="qa-card-tag qa-tag-zixin">自我怀疑</span>
+      <div class="qa-question">投了 100 多份简历都石沉大海，开始怀疑自己是不是真的很差......</div>
+      <div class="qa-answer">
+        <div class="qa-answer-text">先抱抱你，这种感觉真的太难受了。但请你相信：简历没回复，99% 是简历或岗位匹配问题，不是"你这个人不行"。我当时也投了 200+ 才找到工作。建议先做三件事：① 让靠谱的学长学姐看一下你的简历......</div>
+      </div>
+      <div class="qa-author">
+        <div class="qa-avatar av4">许</div>
+        <div class="qa-author-info">
+          <div class="qa-author-name">许学姐 · 招商银行</div>
+          <div class="qa-author-school">江西师大 · 行政管理</div>
+        </div>
+        <div class="qa-stats">
+          <span>👍 4.2k</span>
+          <span>💬 728</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Q5 -->
+    <div class="qa-card">
+      <span class="qa-card-tag qa-tag-renji">人际关系</span>
+      <div class="qa-question">看到同学一个个拿到 offer，我还在投简历，朋友圈都不敢看了</div>
+      <div class="qa-answer">
+        <div class="qa-answer-text">这种感觉我太熟悉了，毕业季就像在被全世界推着跑。但我后来发现一个真相：每个人的时间线是不一样的。我那年最后一个拿 offer 的同学，反而成了我们班发展最好的之一。建议你：先关掉朋友圈一周......</div>
+      </div>
+      <div class="qa-author">
+        <div class="qa-avatar av6">柳</div>
+        <div class="qa-author-info">
+          <div class="qa-author-name">柳学姐 · 华为产品经理</div>
+          <div class="qa-author-school">复旦大学 · 心理学</div>
+        </div>
+        <div class="qa-stats">
+          <span>👍 5.1k</span>
+          <span>💬 892</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Q6 -->
+    <div class="qa-card">
+      <span class="qa-card-tag qa-tag-mianshi">面试焦虑</span>
+      <div class="qa-question">群面被淘汰之后，开始害怕跟陌生人说话，怎么自我调节？</div>
+      <div class="qa-answer">
+        <div class="qa-answer-text">群面被淘汰真的特别打击自信心，我懂。但你要知道，群面淘汰更多是"组合"问题不是"个人"问题。有时候你太强了反而会被淘汰，因为面试官觉得你不会合作。建议你：先去面一些不重要的实习练手......</div>
+      </div>
+      <div class="qa-author">
+        <div class="qa-avatar av5">郑</div>
+        <div class="qa-author-info">
+          <div class="qa-author-name">郑学长 · 阿里运营</div>
+          <div class="qa-author-school">中山大学 · 营销</div>
+        </div>
+        <div class="qa-stats">
+          <span>👍 1.8k</span>
+          <span>💬 342</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 提问引导 -->
+    <div class="qa-ask-card">
+      <div class="qa-ask-title">💌 没有找到你的问题？</div>
+      <div class="qa-ask-sub">向 38 万 + 上岸学长学姐提问，平均 2 小时内有人回复你</div>
+      <button class="qa-ask-btn">我想提问 →</button>
+    </div>
+  </div>
+</div>
+
+<!-- 心理课堂 -->
+<div class="mind-course-section">
+  <div class="section-card" style="background:#fff;border-radius:16px;">
+    <div class="section-head"><div class="section-title">求职心理疗愈课堂</div><a class="section-link" onclick="goto(&#39;course&#39;)">查看全部 →</a></div>
+    <div class="course-grid">
+      <div class="course-card"><div class="course-cover green">面试<div class="course-badge">免费</div></div><div class="course-info"><div class="course-name">面试紧张自救指南：5 个技巧立刻见效</div><div class="course-meta"><span class="course-price" style="color:#00a684;">免费</span><span class="course-students">12.6w 学习</span></div></div></div>
+      <div class="course-card"><div class="course-cover">备考</div><div class="course-info"><div class="course-name">考研内耗严重？心理学博士这样救自己</div><div class="course-meta"><span class="course-price">¥ 49</span><span class="course-students">3.2w 学习</span></div></div></div>
+      <div class="course-card"><div class="course-cover orange">择业</div><div class="course-info"><div class="course-name">选 offer 总后悔？破解决策焦虑指南</div><div class="course-meta"><span class="course-price">¥ 39</span><span class="course-students">2.8w 学习</span></div></div></div>
+      <div class="course-card"><div class="course-cover red">失败</div><div class="course-info"><div class="course-name">考研失利后的心态重建 30 天</div><div class="course-meta"><span class="course-price">¥ 99</span><span class="course-students">1.6w 学习</span></div></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- 隐私 / 合规承诺 -->
+<div class="mind-promise">
+  <div class="promise-card">
+    <div class="promise-icon-big">🔒</div>
+    <div class="promise-content">
+      <h4>我们认真守护每一份信任</h4>
+      <p>你在这里说的每一句话都受到保护。所有数据加密存储、匿名展示，严格遵循《个人信息保护法》。专业心理咨询由持证咨询师提供，绝不外泄。</p>
+      <div class="promise-tags">
+        <span class="promise-tag">✓ 数据加密</span>
+        <span class="promise-tag">✓ 匿名保护</span>
+        <span class="promise-tag">✓ 持证咨询师</span>
+        <span class="promise-tag">✓ 合规审查</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+</div>
+</div>
+
+<!-- ==================== 课程中心 ==================== -->
+<div class="page" id="page-course">
+
+<section class="page-banner orange">
+  <div class="banner-inner">
+    <div class="banner-left">
+      <h1>📖 课程中心 · 上岸路上不孤单</h1>
+      <p>公考 / 考研 / 求职 / 职业素养四大方向，与你的测评结果、目标岗位深度联动推荐</p>
+      <div class="banner-stats">
+        <div class="banner-stat"><div class="banner-stat-num">1,200+</div><div class="banner-stat-lbl">精品课程</div></div>
+        <div class="banner-stat"><div class="banner-stat-num">200+</div><div class="banner-stat-lbl">合作讲师</div></div>
+        <div class="banner-stat"><div class="banner-stat-num">98%</div><div class="banner-stat-lbl">好评率</div></div>
+      </div>
+    </div>
+    <button class="banner-cta">🎁 新人 9.9 体验</button>
+  </div>
+</section>
+
+<div class="main full">
+
+  <div class="filter-card">
+    <div class="filter-row">
+      <div class="filter-label">课程方向</div>
+      <div class="filter-options"><button class="orange active">全部</button><button>公考</button><button>考研</button><button>求职技能</button><button>职业素养</button><button>心理调节</button></div>
+    </div>
+    <div class="filter-row">
+      <div class="filter-label">价格区间</div>
+      <div class="filter-options"><button class="active">不限</button><button class="">免费</button><button class="">9.9 体验</button><button class="">100 以下</button><button class="">100-500</button><button class="">500+</button></div>
+    </div>
+    <div class="filter-row">
+      <div class="filter-label">学历推荐</div>
+      <div class="filter-options"><button class="active">全部学历</button><button>专科推荐</button><button>本科推荐</button><button>985/211 推荐</button></div>
+    </div>
+  </div>
+
+  <div class="section-card">
+    <div class="section-head"><div class="section-title">📌 公考考编精选</div><a class="section-link">全部公考课 →</a></div>
+    <div class="course-grid">
+      <div class="course-card"><div class="course-cover orange">行测<div class="course-badge">爆款</div></div><div class="course-info"><div class="course-name">26 国考行测系统课</div><div class="course-meta"><span class="course-price">¥ 399</span><span class="course-students">8.6w 报名</span></div></div></div>
+      <div class="course-card"><div class="course-cover">申论<div class="course-badge">押题</div></div><div class="course-info"><div class="course-name">申论写作模板拆解</div><div class="course-meta"><span class="course-price">¥ 299</span><span class="course-students">6.2w 报名</span></div></div></div>
+      <div class="course-card"><div class="course-cover purple">面试<div class="course-badge">名师</div></div><div class="course-info"><div class="course-name">公考结构化面试 1V1</div><div class="course-meta"><span class="course-price">¥ 1,299</span><span class="course-students">1.2w 报名</span></div></div></div>
+      <div class="course-card"><div class="course-cover gold">选调<div class="course-badge">精品</div></div><div class="course-info"><div class="course-name">选调生综合素质冲刺</div><div class="course-meta"><span class="course-price">¥ 799</span><span class="course-students">8.4k 报名</span></div></div></div>
+    </div>
+  </div>
+
+  <div class="section-card">
+    <div class="section-head"><div class="section-title">📚 考研全程班</div><a class="section-link">全部考研课 →</a></div>
+    <div class="course-grid">
+      <div class="course-card"><div class="course-cover">英语</div><div class="course-info"><div class="course-name">26 考研英语全程班</div><div class="course-meta"><span class="course-price">¥ 599</span><span class="course-students">3.2w 报名</span></div></div></div>
+      <div class="course-card"><div class="course-cover orange">政治</div><div class="course-info"><div class="course-name">26 考研政治冲刺班</div><div class="course-meta"><span class="course-price">¥ 399</span><span class="course-students">5.8w 报名</span></div></div></div>
+      <div class="course-card"><div class="course-cover green">数学</div><div class="course-info"><div class="course-name">26 考研数学三全程</div><div class="course-meta"><span class="course-price">¥ 899</span><span class="course-students">2.1w 报名</span></div></div></div>
+      <div class="course-card"><div class="course-cover purple">复试</div><div class="course-info"><div class="course-name">复试英语 + 综合面试</div><div class="course-meta"><span class="course-price">¥ 299</span><span class="course-students">1.6w 报名</span></div></div></div>
+    </div>
+  </div>
+
+  <div class="section-card">
+    <div class="section-head"><div class="section-title">💼 求职技能 · 校招实战</div><a class="section-link">全部求职课 →</a></div>
+    <div class="course-grid">
+      <div class="course-card"><div class="course-cover dark"><div class="course-badge">免费</div>简历</div><div class="course-info"><div class="course-name">大厂简历从 0 到 1 写作课</div><div class="course-meta"><span class="course-price" style="color:#00d4a3;">免费</span><span class="course-students">15.8w 学习</span></div></div></div>
+      <div class="course-card"><div class="course-cover red">面试</div><div class="course-info"><div class="course-name">互联网大厂面试真题精讲</div><div class="course-meta"><span class="course-price">¥ 199</span><span class="course-students">8.3w 报名</span></div></div></div>
+      <div class="course-card"><div class="course-cover cyan">群面</div><div class="course-info"><div class="course-name">群面无领导小组讨论破局</div><div class="course-meta"><span class="course-price">¥ 99</span><span class="course-students">4.2w 报名</span></div></div></div>
+      <div class="course-card"><div class="course-cover gold">国企</div><div class="course-info"><div class="course-name">央国企笔面试一站通</div><div class="course-meta"><span class="course-price">¥ 499</span><span class="course-students">3.6w 报名</span></div></div></div>
+    </div>
+  </div>
+
+  <div class="section-card">
+    <div class="section-head"><div class="section-title">🚀 职业素养 · 上岸前必修</div><a class="section-link">全部素养课 →</a></div>
+    <div class="course-grid">
+      <div class="course-card"><div class="course-cover purple">礼仪</div><div class="course-info"><div class="course-name">职场商务礼仪 30 讲</div><div class="course-meta"><span class="course-price">¥ 49</span><span class="course-students">5.6w 学习</span></div></div></div>
+      <div class="course-card"><div class="course-cover">Office</div><div class="course-info"><div class="course-name">Excel + PPT 职场进阶</div><div class="course-meta"><span class="course-price">¥ 99</span><span class="course-students">12.3w 学习</span></div></div></div>
+      <div class="course-card"><div class="course-cover green">AI</div><div class="course-info"><div class="course-name">AI 工具高效办公实战</div><div class="course-meta"><span class="course-price">¥ 199</span><span class="course-students">8.7w 学习</span></div></div></div>
+      <div class="course-card"><div class="course-cover orange">沟通</div><div class="course-info"><div class="course-name">职场高情商沟通术</div><div class="course-meta"><span class="course-price">¥ 79</span><span class="course-students">4.2w 学习</span></div></div></div>
+    </div>
+  </div>
+
+</div>
+</div>
+
+<!-- ==================== 校友圈 ==================== -->
+<div class="page" id="page-circle">
+
+<section class="page-banner">
+  <div class="banner-inner">
+    <div class="banner-left">
+      <h1>👥 校友圈 · 经验比信息更值钱</h1>
+      <p>上岸学长学姐的真实经验，让你少走 90% 的弯路</p>
+      <div class="banner-stats">
+        <div class="banner-stat"><div class="banner-stat-num">38w+</div><div class="banner-stat-lbl">活跃用户</div></div>
+        <div class="banner-stat"><div class="banner-stat-num">12.6k</div><div class="banner-stat-lbl">上岸经验贴</div></div>
+        <div class="banner-stat"><div class="banner-stat-num">200+</div><div class="banner-stat-lbl">合作高校</div></div>
+      </div>
+    </div>
+    <button class="banner-cta">✍️ 发布你的经验</button>
+  </div>
+</section>
+
+<div class="main">
+  <div class="content">
+
+    <div class="section-card" style="padding:0;">
+      <div class="job-tabs" style="padding:0 24px;border-bottom:1px solid #f0f0f0;margin-bottom:0;">
+        <div class="job-tab active">推荐</div>
+        <div class="job-tab">上岸经验</div>
+        <div class="job-tab">面试复盘</div>
+        <div class="job-tab">备考心得</div>
+        <div class="job-tab">求助提问</div>
+        <div class="job-tab">心理树洞</div>
+      </div>
+    </div>
+
+    <div class="post-card">
+      <div class="post-head">
+        <div class="post-avatar a1">林</div>
+        <div class="post-author">
+          <div class="post-name">林同学 <span class="post-tier tier-985">985/211</span></div>
+          <div class="post-school">浙江大学 · 计算机 · 已上岸字节</div>
+        </div>
+      </div>
+      <div class="post-content">
+        <strong>【上岸贴】字节跳动算法岗 SP offer 复盘</strong><br><br>
+        从开始投递到收到 offer 用了整整 4 个月。最大的感受是：技术准备 30%，心态准备 70%。<br><br>
+        三轮技术面 + 一轮交叉面 + HR 面，每轮都不一样。算法题难度其实没大家想的那么夸张，重点是反复练 LeetCode 中等难度题目，把面试官常考的几类（DP、二叉树、滑动窗口）刷透就够用。<br><br>
+        最难的是心态——四个月期间被快手、美团、阿里都挂过。建议同学们把"被挂"当成日常，别太当回事。我用了职心汇的心理护航功能，挺管用的，焦虑爆表的几个晚上靠测评 + 冥想缓过来的 💪
+      </div>
+      <div class="post-actions">
+        <span>👍 1,847 赞同</span>
+        <span>💬 326 评论</span>
+        <span>⭐ 2,103 收藏</span>
+        <span>📤 转发</span>
+      </div>
+    </div>
+
+    <div class="post-card">
+      <div class="post-head">
+        <div class="post-avatar a2">王</div>
+        <div class="post-author">
+          <div class="post-name">王同学 <span class="post-tier tier-zhuanke">专科</span></div>
+          <div class="post-school">江苏经贸职院 · 智能制造 · 海尔在职</div>
+        </div>
+      </div>
+      <div class="post-content">
+        <strong>【经验】专科生也能拿到 10K offer，靠的是这三点</strong><br><br>
+        我是一所普通专科的智能制造专业学生，毕业前同时拿了海尔、美的、格力三个 offer，最后选了海尔，起薪 8.5K，包吃住。<br><br>
+        给学弟学妹的建议：<br>
+        ① 别死磕本科都难进的岗位，专科有专科自己的赛道，制造业、电商运营、护理这些行业其实更香<br>
+        ② 一定要考至少 2-3 个技能证书，焊工、电工、电商运营师都行<br>
+        ③ 暑期一定要去工厂顶岗实习，最好就是你目标公司
+      </div>
+      <div class="post-actions">
+        <span>👍 3,256 赞同</span>
+        <span>💬 612 评论</span>
+        <span>⭐ 4,108 收藏</span>
+        <span>📤 转发</span>
+      </div>
+    </div>
+
+    <div class="post-card">
+      <div class="post-head">
+        <div class="post-avatar a3">陈</div>
+        <div class="post-author">
+          <div class="post-name">陈同学 <span class="post-tier tier-benke">本科</span></div>
+          <div class="post-school">江西师范大学 · 行政管理 · 26 考公</div>
+        </div>
+      </div>
+      <div class="post-content">
+        <strong>【求助】双非本科该考公还是直接就业？纠结到失眠</strong><br><br>
+        我是江西一所双非师范学校的行政管理专业，大四开学了还没想好方向。<br><br>
+        父母希望我考公（家在县城），同学都说我考公没竞争力（双非且专业内卷），但我自己投了一些企业又没什么回复。<br><br>
+        最近用了职心汇的 MBTI 测评，结果是 ISFJ，系统推荐我考事业单位/教师编。但我自己又觉得不甘心。<br><br>
+        想问下有没有类似情况的学长学姐？怎么做的选择？
+      </div>
+      <div class="post-actions">
+        <span>👍 386 赞同</span>
+        <span>💬 142 评论</span>
+        <span>⭐ 521 收藏</span>
+        <span>📤 转发</span>
+      </div>
+    </div>
+
+    <div class="post-card">
+      <div class="post-head">
+        <div class="post-avatar a4">许</div>
+        <div class="post-author">
+          <div class="post-name">许同学 <span class="post-tier tier-985">985/211</span></div>
+          <div class="post-school">复旦大学 · 经济 · 26 选调</div>
+        </div>
+      </div>
+      <div class="post-content">
+        <strong>【经验】选调生面试我是这样准备的 (附逐字稿模板)</strong><br><br>
+        刚结束浙江省定向选调的面试，自我感觉良好。把准备过程分享一下：<br><br>
+        1. <strong>结构化面试六大题型</strong>必须熟练，每天对着镜子练 2-3 道<br>
+        2. <strong>时政热点</strong>持续积累，重点关注党的二十届会议精神<br>
+        3. <strong>自我介绍逐字稿</strong>反复打磨，控制在 90 秒内<br>
+        4. 一定要去线下面试模拟，线上的氛围跟现场差太多了
+      </div>
+      <div class="post-actions">
+        <span>👍 928 赞同</span>
+        <span>💬 187 评论</span>
+        <span>⭐ 1,402 收藏</span>
+        <span>📤 转发</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="sidebar">
+    <div class="section-card">
+      <div class="section-title" style="font-size:14px;margin-bottom:14px;">🔥 热门话题</div>
+      <div class="exam-list">
+        <a><span># 26 考研冲刺日记</span><span class="hot">12w 讨论</span></a>
+        <a><span># 国考报名最后一周</span><span class="hot">8.6w</span></a>
+        <a><span># 校招简历改造计划</span><span>6.2w</span></a>
+        <a><span># 双非逆袭上岸记</span><span>4.8w</span></a>
+        <a><span># 应届入职第一年</span><span>3.6w</span></a>
+        <a><span># MBTI 决定职业方向</span><span>2.8w</span></a>
+      </div>
+    </div>
+
+    <div class="section-card">
+      <div class="section-title" style="font-size:14px;margin-bottom:14px;">🏆 本月活跃高校</div>
+      <div class="exam-list">
+        <a><span>① 浙江大学</span><span>2,847 人</span></a>
+        <a><span>② 武汉大学</span><span>2,316 人</span></a>
+        <a><span>③ 中山大学</span><span>2,108 人</span></a>
+        <a><span>④ 复旦大学</span><span>1,932 人</span></a>
+        <a><span>⑤ 南京大学</span><span>1,847 人</span></a>
+      </div>
+    </div>
+
+    <div class="section-card" style="background:linear-gradient(135deg,#fff7e8,#ffe9c8);border:1px solid #ff7a45;">
+      <div style="font-size:14px;font-weight:700;color:#1a2942;margin-bottom:8px;">💡 发帖即可获奖励</div>
+      <div style="font-size:12px;color:#666;margin-bottom:12px;line-height:1.6;">优质上岸经验贴最高可获 200 元现金奖励 + 终身会员</div>
+      <button style="background:#ff7a45;color:#fff;width:100%;padding:10px;border-radius:6px;font-size:13px;font-weight:500;">写经验贴 →</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- ==================== HR 端 / 合作端 ==================== -->
+<div class="page" id="page-hr">
+
+<section class="hr-banner">
+  <div class="hr-banner-inner">
+    <h1>🤝 合作通道 · 让人才精准触达你</h1>
+    <p>面向 200+ 合作高校、12.6 万岗位入驻、覆盖全国 38% 应届毕业生群体的垂直校招生态</p>
+    <div style="display:flex;gap:12px;">
+      <button class="banner-cta" style="background:#fff;color:#ff7a45;">🏢 企业入驻</button>
+      <button class="banner-cta" style="background:rgba(255,255,255,0.2);backdrop-filter:blur(10px);">🎓 高校合作</button>
+    </div>
+  </div>
+</section>
+
+<div class="main full">
+
+  <div class="section-card">
+    <div class="section-head"><div class="section-title">企业服务套餐</div></div>
+    <div class="course-grid" style="grid-template-columns:repeat(3,1fr);">
+      <div class="course-card" style="border:1px solid #e0e0e0;">
+        <div style="background:#f5f6fa;padding:32px 24px;text-align:center;">
+          <div style="font-size:14px;color:#999;margin-bottom:8px;">基础发布套餐</div>
+          <div style="font-size:32px;font-weight:700;color:#1a2942;">¥ 5,000<span style="font-size:14px;color:#999;font-weight:400;"> / 年</span></div>
+        </div>
+        <div class="course-info" style="padding:24px;">
+          <div style="font-size:13px;color:#555;line-height:2;">
+            ✓ 岗位发布 (不限数量)<br>
+            ✓ 简历筛选<br>
+            ✓ 数据统计基础版<br>
+            ✓ 客服支持
+          </div>
+          <button style="background:#fff;color:#2750e8;border:1px solid #2750e8;width:100%;padding:10px;border-radius:6px;margin-top:16px;font-weight:500;">咨询详情</button>
+        </div>
+      </div>
+      <div class="course-card" style="border:2px solid #ff7a45;position:relative;">
+        <div style="position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:#ff7a45;color:#fff;padding:4px 16px;border-radius:12px;font-size:12px;font-weight:500;">推荐 ★</div>
+        <div style="background:linear-gradient(135deg,#fff7e8,#ffe9c8);padding:32px 24px;text-align:center;">
+          <div style="font-size:14px;color:#666;margin-bottom:8px;">精准推送套餐</div>
+          <div style="font-size:32px;font-weight:700;color:#ff7a45;">¥ 20,000<span style="font-size:14px;color:#999;font-weight:400;"> / 年</span></div>
+        </div>
+        <div class="course-info" style="padding:24px;">
+          <div style="font-size:13px;color:#555;line-height:2;">
+            ✓ 包含基础套餐所有功能<br>
+            ✓ <strong>按学历分层精准推送</strong><br>
+            ✓ 校园招聘会预约权限<br>
+            ✓ 高级数据分析报告<br>
+            ✓ 专属客户经理
+          </div>
+          <button style="background:#ff7a45;color:#fff;width:100%;padding:10px;border-radius:6px;margin-top:16px;font-weight:500;">立即开通</button>
+        </div>
+      </div>
+      <div class="course-card" style="border:1px solid #e0e0e0;">
+        <div style="background:#1a2942;color:#fff;padding:32px 24px;text-align:center;">
+          <div style="font-size:14px;opacity:0.7;margin-bottom:8px;">定制猎聘套餐</div>
+          <div style="font-size:32px;font-weight:700;">¥ 50,000<span style="font-size:14px;opacity:0.6;font-weight:400;"> 起</span></div>
+        </div>
+        <div class="course-info" style="padding:24px;">
+          <div style="font-size:13px;color:#555;line-height:2;">
+            ✓ 包含全部基础功能<br>
+            ✓ 高端岗位定向猎聘<br>
+            ✓ 简历背景调查服务<br>
+            ✓ 入职跟踪 6 个月<br>
+            ✓ 一对一专属顾问
+          </div>
+          <button style="background:#1a2942;color:#fff;width:100%;padding:10px;border-radius:6px;margin-top:16px;font-weight:500;">商务洽谈</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-card">
+    <div class="section-head"><div class="section-title">高校合作 · 共建校园就业生态</div></div>
+    <div class="resource-grid">
+      <div class="resource-card"><div class="resource-icon">数</div><div class="resource-title">就业数据看板</div><div class="resource-desc">脱敏后的学生就业去向 + 心理状态数据</div></div>
+      <div class="resource-card"><div class="resource-icon">岗</div><div class="resource-title">校招资源对接</div><div class="resource-desc">8500+ 优质企业岗位资源</div></div>
+      <div class="resource-card"><div class="resource-icon">心</div><div class="resource-title">心理服务协作</div><div class="resource-desc">与高校心理中心数据互通</div></div>
+      <div class="resource-card"><div class="resource-icon">课</div><div class="resource-title">就业课程定制</div><div class="resource-desc">为高校提供专属就业指导课</div></div>
+    </div>
+  </div>
+
+  <div class="section-card" style="text-align:center;padding:48px;">
+    <div style="font-size:24px;font-weight:700;color:#1a2942;margin-bottom:12px;">想了解更多合作细节？</div>
+    <div style="color:#666;margin-bottom:24px;">商务对接邮箱：partner@zhixinhui.com · 联系电话：400-XXX-XXXX</div>
+    <button class="banner-cta">📞 立即联系商务团队</button>
+  </div>
+
+</div>
+</div>
+
+<!-- ==================== 底部 ==================== -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-cities">
+      <div class="footer-cities-title">📍 热门城市求职</div>
+      <div class="footer-cities-list">
+        <a onclick="goto(&#39;jobs&#39;)">北京招聘</a><a onclick="goto(&#39;jobs&#39;)">上海招聘</a><a onclick="goto(&#39;jobs&#39;)">深圳招聘</a><a onclick="goto(&#39;jobs&#39;)">广州招聘</a>
+        <a onclick="goto(&#39;jobs&#39;)">杭州招聘</a><a onclick="goto(&#39;jobs&#39;)">成都招聘</a><a onclick="goto(&#39;jobs&#39;)">南京招聘</a><a onclick="goto(&#39;jobs&#39;)">武汉招聘</a>
+        <a onclick="goto(&#39;jobs&#39;)">西安招聘</a><a onclick="goto(&#39;jobs&#39;)">重庆招聘</a><a onclick="goto(&#39;jobs&#39;)">苏州招聘</a><a onclick="goto(&#39;jobs&#39;)">天津招聘</a>
+        <a onclick="goto(&#39;jobs&#39;)">长沙招聘</a><a onclick="goto(&#39;jobs&#39;)">郑州招聘</a><a onclick="goto(&#39;jobs&#39;)">青岛招聘</a><a onclick="goto(&#39;jobs&#39;)">合肥招聘</a>
+        <a onclick="goto(&#39;jobs&#39;)">济南招聘</a><a onclick="goto(&#39;jobs&#39;)">福州招聘</a><a onclick="goto(&#39;jobs&#39;)">厦门招聘</a><a onclick="goto(&#39;jobs&#39;)">东莞招聘</a>
+      </div>
+    </div>
+
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo" onclick="goto(&#39;home&#39;)">
+          <div class="logo-mark">职</div>
+          <div class="logo-text"><span class="logo-cn">职心汇</span><span class="logo-en">ZHIXINHUI</span></div>
+        </div>
+        <div class="footer-slogan">一心助力择业<br>守护身心成长</div>
+        <div class="footer-contact">客服电话：400-XXX-XXXX<br>邮箱：service@zhixinhui.com<br>地址：XX 市 XX 区 XX 大学创业园</div>
+      </div>
+      <div class="footer-col"><h5>找工作</h5>
+        <a onclick="goto(&#39;jobs&#39;)">分层求职</a><a onclick="goto(&#39;jobs&#39;)">校园招聘</a>
+        <a onclick="goto(&#39;jobs&#39;)">实习内推</a><a onclick="goto(&#39;jobs&#39;)">国企央企</a><a onclick="goto(&#39;jobs&#39;)">互联网大厂</a>
+      </div>
+      <div class="footer-col"><h5>备考升学</h5>
+        <a onclick="goto(&#39;kaoyan&#39;)">考研专区</a><a onclick="goto(&#39;kaogong&#39;)">国考省考</a>
+        <a onclick="goto(&#39;kaogong&#39;)">选调生</a><a onclick="goto(&#39;kaogong&#39;)">教师编</a><a onclick="goto(&#39;kaogong&#39;)">事业单位</a>
+      </div>
+      <div class="footer-col"><h5>专属服务</h5>
+        <a onclick="goto(&#39;test&#39;)">职业测评</a><a onclick="goto(&#39;mind&#39;)">心理护航</a>
+        <a onclick="goto(&#39;course&#39;)">简历诊断</a><a onclick="goto(&#39;course&#39;)">面试辅导</a><a onclick="goto(&#39;course&#39;)">课程中心</a>
+      </div>
+      <div class="footer-col"><h5>关于我们</h5>
+        <a>公司介绍</a><a>合作高校</a><a onclick="goto(&#39;hr&#39;)">企业入驻</a><a>加入我们</a><a>联系我们</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">© 2026 职心汇 ZhiXinHui · 大学生分层就业一站式服务平台 · 京 ICP 备 2026XXXXXX 号</div>
+  </div>
+</footer>
+
+<!-- ==================== 登录/注册弹窗 ==================== -->
+<div class="modal-overlay" id="modal">
+  <div class="modal">
+    <div class="modal-close" onclick="closeModal()">✕</div>
+    <div class="modal-tabs">
+      <button id="tabLogin" class="active" onclick="switchModalTab(&#39;login&#39;)">登录</button>
+      <button id="tabRegister" onclick="switchModalTab(&#39;register&#39;)" class="">注册</button>
+    </div>
+    <h3 id="modalTitle">欢迎回来</h3>
+    <p id="modalSub">登录开启你的分层求职之旅</p>
+    
+    <div id="loginForm" style="display: block;">
+      <div class="form-group"><label>手机号</label><input type="tel" placeholder="请输入手机号"></div>
+      <div class="form-group"><label>密码 / 验证码</label><input type="password" placeholder="请输入密码或验证码"></div>
+      <button class="form-submit" onclick="alert(&#39;登录成功！(演示版本，实际功能开发中)&#39;)">立即登录</button>
+      <div class="form-tips">还没账号？<a style="color:#2750e8;cursor:pointer;" onclick="switchModalTab(&#39;register&#39;)">立即注册</a></div>
+    </div>
+    
+    <div id="registerForm" style="display: none;">
+      <div class="form-group"><label>手机号</label><input type="tel" placeholder="请输入手机号"></div>
+      <div class="form-group"><label>验证码</label><input type="text" placeholder="请输入验证码"></div>
+      <div class="form-group"><label>学历层次 <span style="color:#ff7a45;font-size:12px;">(核心：决定推送策略)</span></label>
+        <select style="width:100%;padding:12px 14px;border:1px solid #e0e0e0;border-radius:6px;font-size:14px;font-family:inherit;outline:none;">
+          <option>请选择你的学历层次</option><option>专科在读 / 应届</option><option>普通本科在读 / 应届</option><option>985/211 在读 / 应届</option><option>研究生在读 / 应届</option>
+        </select>
+      </div>
+      <button class="form-submit" onclick="alert(&#39;注册成功！(演示版本，实际功能开发中)&#39;)">立即注册</button>
+      <div class="form-tips">注册即视为同意《用户协议》和《隐私政策》</div>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== AI 模拟面试 浮窗按钮 ==================== -->
+<div class="ai-fab">
+  <button class="ai-fab-btn" onclick="openAiModal()">
+    <div class="ai-fab-icon">🤖</div>
+    <span>AI 模拟面试</span>
+    <span class="ai-fab-badge">NEW</span>
+  </button>
+</div>
+
+<!-- AI 模拟面试 弹窗 -->
+<div class="ai-modal" id="aiModal">
+  <div class="ai-modal-inner">
+    <div class="ai-modal-header">
+      <div class="ai-modal-close" onclick="closeAiModal()">✕</div>
+      <div class="ai-modal-title">🤖 AI 智能面试官 <span class="ai-modal-tag">BETA</span></div>
+      <div class="ai-modal-sub">7×24 在线模拟面试 · 即时反馈 · 给你真实大厂面试体验</div>
+    </div>
+    <div class="ai-modal-body">
+      <div style="margin-bottom:12px;font-size:13px;color:#555;font-weight:500;">📋 选择面试场景</div>
+      <div class="ai-scene-picker">
+        <div class="ai-scene" data-scene="互联网大厂"><div class="ai-scene-emoji">💻</div><div class="ai-scene-name">大厂技术</div></div>
+        <div class="ai-scene" data-scene="国企央企"><div class="ai-scene-emoji">🏛️</div><div class="ai-scene-name">国企央企</div></div>
+        <div class="ai-scene" data-scene="公考结构化"><div class="ai-scene-emoji">📜</div><div class="ai-scene-name">公考面试</div></div>
+        <div class="ai-scene active" data-scene="考研复试"><div class="ai-scene-emoji">🎓</div><div class="ai-scene-name">考研复试</div></div>
+      </div>
+
+      <div class="ai-chat" id="aiChat">
+        <div class="ai-msg">
+          <div class="ai-msg-avatar ai">AI</div>
+          <div class="ai-msg-bubble">已切换到 <strong>「考研复试」</strong>面试场景 🎯<br><br>第一题：<strong>欢迎参加复试。请用 2 分钟介绍你的本科学习经历和研究兴趣。</strong></div>
+        </div>
+      </div>
+
+      <div class="ai-input-row">
+        <input class="ai-input" id="aiInput" placeholder="输入你的回答，按 Enter 发送 ...">
+        <button class="ai-send" onclick="sendAiMessage()">发送</button>
+      </div>
+
+      <div class="ai-features">
+        <div class="ai-feature"><div class="ai-feature-num">128</div>面试题库</div>
+        <div class="ai-feature"><div class="ai-feature-num">8.6w</div>已模拟用户</div>
+        <div class="ai-feature"><div class="ai-feature-num">4.8</div>用户评分</div>
+        <div class="ai-feature"><div class="ai-feature-num">7×24</div>随时可用</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  // 单页路由切换
+  function goto(page) {
+    document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+    const target = document.getElementById('page-' + page);
+    if (target) target.classList.add('active');
+    
+    document.querySelectorAll('.nav-menu a').forEach(a => a.classList.remove('active'));
+    const navItem = document.querySelector(`.nav-menu a[data-page="${page}"]`);
+    if (navItem) navItem.classList.add('active');
+    
+    // 滚动到顶部
+    window.scrollTo({top: 0, behavior: 'smooth'});
+  }
+
+  // 导航点击
+  document.querySelectorAll('.nav-menu a').forEach(a => {
+    a.addEventListener('click', e => {
+      e.preventDefault();
+      const page = a.getAttribute('data-page');
+      if (page) goto(page);
+    });
+  });
+
+  // 学历分层切换
+  document.querySelectorAll('.tier-switch button').forEach((btn, idx) => {
+    if (idx === 0) return;
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.tier-switch button').forEach((b, i) => { if (i !== 0) b.classList.remove('active'); });
+      btn.classList.add('active');
+      const tier = btn.textContent.trim();
+      const title = document.querySelector('.hero-title');
+      const map = {
+        '专科': '为 <span class="hl">专科生</span> 精准匹配岗位与备考路径',
+        '本科': '为 <span class="hl">普通本科生</span> 精准匹配岗位与备考路径',
+        '985 / 211': '为 <span class="hl">985 / 211 学生</span> 精准匹配岗位与备考路径',
+        '研究生': '为 <span class="hl">研究生</span> 精准匹配岗位与备考路径'
+      };
+      if (title && map[tier]) title.innerHTML = map[tier];
+    });
+  });
+
+  // 岗位 tab 切换
+  document.querySelectorAll('.job-tab').forEach(tab => {
+    tab.addEventListener('click', () => {
+      const siblings = tab.parentElement.querySelectorAll('.job-tab');
+      siblings.forEach(t => t.classList.remove('active'));
+      tab.classList.add('active');
+    });
+  });
+
+  // 考研倒计时 tab
+  document.querySelectorAll('.exam-tabs button').forEach(tab => {
+    tab.addEventListener('click', () => {
+      const siblings = tab.parentElement.querySelectorAll('button');
+      siblings.forEach(t => t.classList.remove('active'));
+      tab.classList.add('active');
+    });
+  });
+
+  // 筛选按钮
+  document.querySelectorAll('.filter-options button').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const siblings = btn.parentElement.querySelectorAll('button');
+      siblings.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+    });
+  });
+
+  // 登录/注册弹窗
+  function openModal(type) {
+    document.getElementById('modal').classList.add('show');
+    switchModalTab(type);
+  }
+  function closeModal() {
+    document.getElementById('modal').classList.remove('show');
+  }
+  function switchModalTab(type) {
+    document.getElementById('tabLogin').classList.toggle('active', type === 'login');
+    document.getElementById('tabRegister').classList.toggle('active', type === 'register');
+    document.getElementById('loginForm').style.display = type === 'login' ? 'block' : 'none';
+    document.getElementById('registerForm').style.display = type === 'register' ? 'block' : 'none';
+    document.getElementById('modalTitle').textContent = type === 'login' ? '欢迎回来' : '加入职心汇';
+    document.getElementById('modalSub').textContent = type === 'login' ? '登录开启你的分层求职之旅' : '完成注册即获 3 次免费职业测评';
+  }
+  document.getElementById('modal').addEventListener('click', e => {
+    if (e.target.id === 'modal') closeModal();
+  });
+
+  // ===== AI 模拟面试 =====
+  let currentScene = '互联网大厂';
+  const aiResponses = {
+    '互联网大厂': [
+      '不错的自我介绍！下一题：<strong>请讲一个你在团队合作中遇到冲突，并最终解决的经历。</strong>（使用 STAR 法回答效果更好哦）',
+      '我注意到你强调了沟通技巧，这是大厂面试官很看重的能力。继续：<strong>如果你和上级在方案选择上有分歧，你会怎么处理？</strong>',
+      '回答有思路，但稍微再具体一点会更好。最后一题压力测试：<strong>为什么我们要在这么多候选人中选你？请用 30 秒回答。</strong>',
+      '🎉 本轮模拟面试完成！综合表现：⭐⭐⭐⭐ 4 分。<br><br>💡 改进建议：① 多用具体数据和案例；② STAR 结构再清晰一些；③ 结尾可以加一句对岗位的热情表达。<br><br>需要我针对某一题再练一次吗？'
+    ],
+    '国企央企': [
+      '很好！国企面试官特别重视稳定性和价值观。下一题：<strong>请谈谈你对国企工作的理解，以及为什么选择国企？</strong>',
+      '回答得不错，建议多体现"奉献""责任"等关键词。继续：<strong>如果工作中遇到机械重复的任务，你会如何应对？</strong>',
+      '🎉 本轮模拟面试完成！综合表现：⭐⭐⭐⭐ 4 分。<br><br>💡 建议：① 多提"为国家发展贡献""扎根基层"等表述；② 自我介绍突出党员身份/学生干部经历；③ 谈未来规划要"安心扎根"。'
+    ],
+    '公考结构化': [
+      '请就以下题目作答：<strong>"领导让你负责一项重要工作，但同事都不配合，你怎么办？"</strong>（这是典型的人际关系题，建议从领导沟通、同事沟通、自我反思三个角度展开）',
+      '思路对了！再来一道：<strong>"近期，某地推出「禁止外卖进校园」政策，引发争议，谈谈你的看法。"</strong>（综合分析题，建议辩证看待）',
+      '🎉 本轮模拟面试完成！综合表现：⭐⭐⭐⭐ 4 分。<br><br>💡 建议：① 答题结构化更明显（首先、其次、最后）；② 站位要高，多从"公仆视角"思考；③ 语言要朴实，不要太多华丽辞藻。'
+    ],
+    '考研复试': [
+      '请用<strong>英文</strong>做一个简短的自我介绍。（复试英语口语是必考项哦）',
+      '英文回答有进步！接下来用中文回答：<strong>请谈谈你的本科毕业论文/最得意的项目。</strong>',
+      '🎉 本轮模拟面试完成！综合表现：⭐⭐⭐⭐ 4 分。<br><br>💡 建议：① 英文口语建议练习常用句型 30 句以上；② 准备 3-5 个个人亮点项目细节；③ 提前研究目标导师的研究方向。'
+    ]
+  };
+  let aiTurnCount = 0;
+
+  function openAiModal() {
+    document.getElementById('aiModal').classList.add('show');
+    aiTurnCount = 0;
+  }
+  function closeAiModal() {
+    document.getElementById('aiModal').classList.remove('show');
+  }
+  document.getElementById('aiModal').addEventListener('click', e => {
+    if (e.target.id === 'aiModal') closeAiModal();
+  });
+
+  // 场景切换
+  document.querySelectorAll('.ai-scene').forEach(scene => {
+    scene.addEventListener('click', () => {
+      document.querySelectorAll('.ai-scene').forEach(s => s.classList.remove('active'));
+      scene.classList.add('active');
+      currentScene = scene.getAttribute('data-scene');
+      aiTurnCount = 0;
+      const chat = document.getElementById('aiChat');
+      const sceneNames = {
+        '互联网大厂': '互联网大厂',
+        '国企央企': '国企央企',
+        '公考结构化': '公考结构化面试',
+        '考研复试': '考研复试'
+      };
+      const firstQs = {
+        '互联网大厂': '请你做一个 60 秒的自我介绍。',
+        '国企央企': '请简单介绍一下你自己，包括你的政治面貌和学生干部经历。',
+        '公考结构化': '考生你好，请简单介绍一下你自己。准备时间 30 秒。',
+        '考研复试': '欢迎参加复试。请用 2 分钟介绍你的本科学习经历和研究兴趣。'
+      };
+      chat.innerHTML = `
+        <div class="ai-msg">
+          <div class="ai-msg-avatar ai">AI</div>
+          <div class="ai-msg-bubble">已切换到 <strong>「${sceneNames[currentScene]}」</strong>面试场景 🎯<br><br>第一题：<strong>${firstQs[currentScene]}</strong></div>
+        </div>
+      `;
+    });
+  });
+
+  function sendAiMessage() {
+    const input = document.getElementById('aiInput');
+    const text = input.value.trim();
+    if (!text) return;
+    const chat = document.getElementById('aiChat');
+    
+    // 用户消息
+    chat.innerHTML += `
+      <div class="ai-msg user">
+        <div class="ai-msg-avatar user">我</div>
+        <div class="ai-msg-bubble">${text}</div>
+      </div>
+    `;
+    input.value = '';
+    chat.scrollTop = chat.scrollHeight;
+
+    // 模拟 AI 思考
+    setTimeout(() => {
+      chat.innerHTML += `
+        <div class="ai-msg" id="typingMsg">
+          <div class="ai-msg-avatar ai">AI</div>
+          <div class="ai-msg-bubble typing">AI 面试官正在思考你的回答 ...</div>
+        </div>
+      `;
+      chat.scrollTop = chat.scrollHeight;
+
+      setTimeout(() => {
+        document.getElementById('typingMsg')?.remove();
+        const responses = aiResponses[currentScene] || aiResponses['互联网大厂'];
+        const response = responses[Math.min(aiTurnCount, responses.length - 1)];
+        aiTurnCount++;
+        chat.innerHTML += `
+          <div class="ai-msg">
+            <div class="ai-msg-avatar ai">AI</div>
+            <div class="ai-msg-bubble">${response}</div>
+          </div>
+        `;
+        chat.scrollTop = chat.scrollHeight;
+      }, 1200);
+    }, 400);
+  }
+
+  // Enter 发送
+  document.getElementById('aiInput').addEventListener('keypress', e => {
+    if (e.key === 'Enter') sendAiMessage();
+  });
+
+  // 心情打卡
+  document.querySelectorAll('.mood-emoji').forEach(emoji => {
+    emoji.addEventListener('click', () => {
+      document.querySelectorAll('.mood-emoji').forEach(e => e.style.borderColor = 'transparent');
+      emoji.style.borderColor = '#00d4a3';
+      emoji.style.background = '#e8f8f0';
+    });
+  });
+
+  // Q&A tab 切换
+  document.querySelectorAll('.qa-tab').forEach(tab => {
+    tab.addEventListener('click', () => {
+      const siblings = tab.parentElement.querySelectorAll('.qa-tab');
+      siblings.forEach(t => t.classList.remove('active'));
+      tab.classList.add('active');
+    });
+  });
+</script>
+
+
+
+</body></html>
